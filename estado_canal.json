@@ -1,5 +1,5 @@
 {
-  "actualizado_utc": "2026-11-29T13:47:35Z",
+  "actualizado_utc": "2026-11-29T16:25:43Z",
   "datos_youtube": true,
   "franja_estreno": {
     "dia": "viernes",
@@ -70,7 +70,7 @@
     {
       "id": "actividad",
       "titulo": "Actividad de los agentes",
-      "valor": "12 tarea(s) en 7 días",
+      "valor": "11 tarea(s) en 7 días",
       "detalle": "Última: Medición diaria de retención (2026-11-28): 2 vídeos medidos el 2026-11-28: retención media 94.2 % a 10 s, 79.8 % a 20 s y 65.5 % a 60 s (meta del plan: 58 % y 28 %).",
       "estado": "ok"
     },
@@ -1032,8 +1032,8 @@
       "ultima_actividad": null,
       "ultimo_run": {
         "estado": "in_progress",
-        "fecha": "2026-11-29T13:47:04Z",
-        "evento": "push"
+        "fecha": "2026-11-29T16:25:11Z",
+        "evento": "schedule"
       }
     },
     {
