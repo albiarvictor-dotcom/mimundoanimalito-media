@@ -1,5 +1,5 @@
 {
-  "actualizado_utc": "2026-12-12T13:04:29Z",
+  "actualizado_utc": "2026-12-12T23:16:10Z",
   "datos_youtube": true,
   "franja_estreno": {
     "dia": "viernes",
@@ -35,14 +35,14 @@
     {
       "id": "horas",
       "titulo": "Horas de visualización (12 meses)",
-      "valor": "1.222,2 de 4.000 h (30,6 %)",
-      "detalle": "Últimas 4 semanas: 63,8 h. Hacen falta unas 333 h al mes.",
+      "valor": "1.222,5 de 4.000 h (30,6 %)",
+      "detalle": "Últimas 4 semanas: 64,1 h. Hacen falta unas 333 h al mes.",
       "estado": "atencion"
     },
     {
       "id": "seg_por_vista",
       "titulo": "Segundos vistos por visita (4 semanas)",
-      "valor": "246 s",
+      "valor": "243 s",
       "detalle": "Los de más de 15 min dan 89 s por visita y los de hasta 5 min 34 s.",
       "estado": "atencion"
     },
@@ -70,7 +70,7 @@
     {
       "id": "actividad",
       "titulo": "Actividad de los agentes",
-      "valor": "11 tarea(s) en 7 días",
+      "valor": "10 tarea(s) en 7 días",
       "detalle": "Última: Medición diaria de retención (2026-12-12): 2 vídeos medidos el 2026-12-12: retención media 94.2 % a 10 s, 79.8 % a 20 s y 65.7 % a 60 s (meta del plan: 58 % y 28 %).",
       "estado": "ok"
     },
@@ -1045,8 +1045,8 @@
       "ultima_actividad": null,
       "ultimo_run": {
         "estado": "in_progress",
-        "fecha": "2026-12-12T13:04:01Z",
-        "evento": "push"
+        "fecha": "2026-12-12T23:15:38Z",
+        "evento": "schedule"
       }
     },
     {
@@ -1172,15 +1172,15 @@
   },
   "horas": {
     "objetivo_h": 4000,
-    "horas_365d": 1222.2,
+    "horas_365d": 1222.5,
     "pct_objetivo": 30.6,
-    "faltan_h": 2777.8,
-    "horas_28d": 63.8,
-    "horas_7d": 2.0,
-    "ritmo_anual_h": 831,
+    "faltan_h": 2777.5,
+    "horas_28d": 64.1,
+    "horas_7d": 2.3,
+    "ritmo_anual_h": 836,
     "veces_hasta_objetivo": 4.8,
     "horas_mes_necesarias": 333,
-    "seg_por_vista_28d": 246,
+    "seg_por_vista_28d": 243,
     "meses": [
       {
         "mes": "2026-01",
@@ -1239,31 +1239,31 @@
       },
       {
         "mes": "2026-12",
-        "vistas": 89,
-        "horas": 4.5
+        "vistas": 105,
+        "horas": 4.8
       }
     ],
     "por_formato": [
       {
         "formato": "hasta 5 min",
         "videos": 33,
-        "vistas": 51591,
-        "horas": 492.6,
+        "vistas": 51602,
+        "horas": 492.8,
         "seg_por_vista": 34,
         "horas_por_video": 14.9
       },
       {
         "formato": "de 6 a 15 min",
         "videos": 7,
-        "vistas": 48763,
-        "horas": 253.8,
+        "vistas": 48767,
+        "horas": 254.0,
         "seg_por_vista": 19,
         "horas_por_video": 36.3
       },
       {
         "formato": "más de 15 min",
         "videos": 9,
-        "vistas": 19115,
+        "vistas": 19116,
         "horas": 470.8,
         "seg_por_vista": 89,
         "horas_por_video": 52.3
@@ -1278,8 +1278,8 @@
       },
       {
         "nombre": "Búsqueda de YouTube",
-        "vistas": 1027,
-        "horas": 40.7,
+        "vistas": 1036,
+        "horas": 40.9,
         "seg_por_vista": 151
       },
       {
@@ -1302,9 +1302,9 @@
       },
       {
         "nombre": "Sin enlace",
-        "vistas": 95,
+        "vistas": 96,
         "horas": 1.6,
-        "seg_por_vista": 62
+        "seg_por_vista": 61
       },
       {
         "nombre": "Enlaces externos",
@@ -1314,9 +1314,9 @@
       },
       {
         "nombre": "Página del canal",
-        "vistas": 129,
-        "horas": 1.0,
-        "seg_por_vista": 30
+        "vistas": 135,
+        "horas": 1.1,
+        "seg_por_vista": 32
       },
       {
         "nombre": "Shorts",
@@ -1328,25 +1328,25 @@
     "por_dispositivo_365d": [
       {
         "nombre": "Móvil",
-        "vistas": 73001,
+        "vistas": 73009,
         "horas": 904.7,
         "seg_por_vista": 49
       },
       {
         "nombre": "Televisión",
-        "vistas": 43426,
-        "horas": 241.4,
+        "vistas": 43431,
+        "horas": 241.6,
         "seg_por_vista": 105
       },
       {
         "nombre": "Tableta",
-        "vistas": 2559,
-        "horas": 45.3,
+        "vistas": 2560,
+        "horas": 45.4,
         "seg_por_vista": 84
       },
       {
         "nombre": "Ordenador",
-        "vistas": 1418,
+        "vistas": 1420,
         "horas": 30.1,
         "seg_por_vista": 118
       }
@@ -1365,7 +1365,7 @@
         "titulo": "🐱 Gatitos Durmiendo 😴 | Canción Relajante para Dormir Bebés | Mi Mundo Animalito",
         "publicado": "2026-01-09",
         "duracion_s": 246,
-        "vistas": 23348,
+        "vistas": 23350,
         "minutos": 14071,
         "horas": 234.5,
         "seg_por_vista": 40
@@ -1374,9 +1374,9 @@
         "titulo": "🐿️ Ardillas Durmiendo en el Bosque Otoñal (10 min) 😴 | Ruido Blanco y Música Relajante para Bebés",
         "publicado": "2026-02-05",
         "duracion_s": 585,
-        "vistas": 46101,
-        "minutos": 10384,
-        "horas": 173.1,
+        "vistas": 46104,
+        "minutos": 10392,
+        "horas": 173.2,
         "seg_por_vista": 54
       },
       {
@@ -1392,26 +1392,26 @@
         "titulo": "🐿️ Ardillas Durmiendo en el Bosque Otoñal 💤| Música Relajante para Dormir Bebés | Mi Mundo Animalito",
         "publicado": "2026-01-21",
         "duracion_s": 241,
-        "vistas": 7600,
-        "minutos": 4375,
-        "horas": 72.9,
+        "vistas": 7601,
+        "minutos": 4379,
+        "horas": 73.0,
         "seg_por_vista": 37
       },
       {
         "titulo": "🐰 Conejitos Durmiendo 😴 | Canción Relajante para Dormir Bebés | Mi Mundo Animalito",
         "publicado": "2026-01-05",
         "duracion_s": 229,
-        "vistas": 2889,
-        "minutos": 2831,
-        "horas": 47.2,
+        "vistas": 2893,
+        "minutos": 2836,
+        "horas": 47.3,
         "seg_por_vista": 65
       },
       {
         "titulo": "🐨 Koalas Familia ❤️ ESPECIAL SAN VALENTÍN 4MIN 😴 | Mi Mundo Animalito",
         "publicado": "2026-02-14",
         "duracion_s": 241,
-        "vistas": 4634,
-        "minutos": 2015,
+        "vistas": 4635,
+        "minutos": 2016,
         "horas": 33.6,
         "seg_por_vista": 26
       },
@@ -1498,7 +1498,7 @@
     "titulo": "Arrorró mi Niño 🐱 Canción de Cuna para Dormir Bebés",
     "publicado": "2026-12-12T00:00:22Z",
     "url": "https://www.youtube.com/watch?v=DuaU7vw9CXs",
-    "visitas_totales": 1,
+    "visitas_totales": 2,
     "visitas_diarias": [],
     "nota": "YouTube Analytics va con 1-2 días de retraso: los últimos días pueden estar incompletos."
   },
