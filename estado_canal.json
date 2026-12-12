@@ -1,5 +1,5 @@
 {
-  "actualizado_utc": "2026-12-12T00:41:27Z",
+  "actualizado_utc": "2026-12-12T13:04:29Z",
   "datos_youtube": true,
   "franja_estreno": {
     "dia": "viernes",
@@ -7,7 +7,7 @@
     "zona": "America/Mexico_City"
   },
   "punto_de_partida": {
-    "actualizado": "2026-12-11",
+    "actualizado": "2026-12-12",
     "puntos": [
       {
         "titulo": "Qué hemos cambiado",
@@ -23,11 +23,11 @@
       },
       {
         "titulo": "Lo que dicen los datos",
-        "texto": "Entre el 90 y el 94 % de las vistas llegan por vídeos sugeridos y quien llega así se va pronto; quien entra por búsqueda o por una lista de reproducción se queda de 2 a 5 veces más. YouTube nos recomienda junto a canciones cantadas, por eso probamos una nana cantada. Quienes se quedan son los de países hispanohablantes, pero desde noviembre llegan sobre todo de otros países: YouTube nos recomienda ahora junto a vídeos en inglés. Desde el 10 de noviembre los estrenos no reciben la tanda de prueba de YouTube (de 2 a 9 vistas cada uno), salvo el maratón en pantalla oscura del 13 de noviembre; todos sonaban con la misma nana, y por eso el próximo vídeo cambia de canción."
+        "texto": "Entre el 90 y el 94 % de las vistas llegan por vídeos sugeridos y quien llega así se va pronto; quien entra por búsqueda o por una lista de reproducción se queda de 2 a 5 veces más. YouTube nos recomienda junto a canciones cantadas, por eso probamos una nana cantada. Quienes se quedan son los de países hispanohablantes, pero desde noviembre llegan sobre todo de otros países: YouTube nos recomienda ahora junto a vídeos en inglés. Desde el 10 de noviembre los estrenos no reciben la tanda de prueba de YouTube (de 2 a 9 vistas cada uno), salvo el maratón en pantalla oscura del 13 de noviembre; todos sonaban con la misma nana, y por eso el vídeo del 11 de diciembre cambió de canción."
       },
       {
         "titulo": "Qué hay que tratar",
-        "texto": "1) Cerrar la prueba del maratón de ardillas en pantalla oscura: no arrancó (4 vistas), y su criterio dice que se dejan los maratones. 2) Escuchar y aprobar el vídeo de la canción «Arrorró mi niño», cantada, con gatitos: está montado y su estreno está previsto el viernes 11 de diciembre. 3) Medir el vídeo de 1 hora del canal Mascotas; el canal Canciones queda congelado hasta enero. 4) Cerrar las lecturas vencidas de los experimentos y decidir qué enseña esta app. 5) Arreglar o pausar los reels de Instagram, que no salen con éxito desde el 26 de octubre."
+        "texto": "1) Cerrar la prueba del maratón de ardillas en pantalla oscura: no arrancó (4 vistas), y su criterio dice que se dejan los maratones. 2) Decidir el vídeo de canción del domingo 13 de diciembre, esta vez con movimiento: «Arrorró mi niño», cantada, con gatitos, se estrenó el viernes 11 y se lee el 18. 3) Medir el vídeo de 1 hora del canal Mascotas; el canal Canciones queda congelado hasta enero. 4) Cerrar las lecturas vencidas de los experimentos y decidir qué enseña esta app. 5) Arreglar o pausar los reels de Instagram, que no salen con éxito desde el 26 de octubre."
       }
     ]
   },
@@ -50,7 +50,7 @@
       "id": "plan_retencion",
       "titulo": "Retención a 20 s (plan de retención)",
       "valor": "79,8 % · meta 58 % · base 50,8 %",
-      "detalle": "A 10 s: 94,2 %. A 60 s: 65,5 % (meta 28 %). 2 vídeos medidos el 2026-12-11; recomendados 90 % de las vistas (+0,0 pp frente a la medición anterior).",
+      "detalle": "A 10 s: 94,2 %. A 60 s: 65,7 % (meta 28 %). 2 vídeos medidos el 2026-12-12; recomendados 90 % de las vistas (+0,0 pp frente a la medición anterior).",
       "estado": "ok"
     },
     {
@@ -70,8 +70,8 @@
     {
       "id": "actividad",
       "titulo": "Actividad de los agentes",
-      "valor": "10 tarea(s) en 7 días",
-      "detalle": "Última: Medición diaria de retención (2026-12-11): 2 vídeos medidos el 2026-12-11: retención media 94.2 % a 10 s, 79.8 % a 20 s y 65.5 % a 60 s (meta del plan: 58 % y 28 %).",
+      "valor": "11 tarea(s) en 7 días",
+      "detalle": "Última: Medición diaria de retención (2026-12-12): 2 vídeos medidos el 2026-12-12: retención media 94.2 % a 10 s, 79.8 % a 20 s y 65.7 % a 60 s (meta del plan: 58 % y 28 %).",
       "estado": "ok"
     },
     {
@@ -127,7 +127,7 @@
       "id": "produccion",
       "titulo": "Producción",
       "valor": null,
-      "detalle": "La producción automática sigue parada. Hasta el 10-ene solo hay pruebas con material que ya existe: el vídeo de la canción «Arrorró mi niño» está montado y espera la aprobación.",
+      "detalle": "La producción automática sigue parada. Hasta el 10-ene solo hay pruebas con material que ya existe: el vídeo de la canción «Arrorró mi niño» se estrenó el 11-dic y se lee el 18-dic.",
       "estado": "en_curso"
     },
     {
@@ -146,7 +146,7 @@
     }
   ],
   "plan_retencion": {
-    "actualizado": "2026-12-11",
+    "actualizado": "2026-12-12",
     "objetivo": "Subir la retención de los vídeos recientes (con 300 vistas o más) a ≥ 58 % a los 20 s y ≥ 28 % a los 60 s antes del 30-nov, y que el 10 % de las vistas lleguen por búsqueda o listas. Desde el 29-nov-2026 es una meta secundaria: se sigue midiendo, pero el objetivo del canal es el de 8 semanas (35 h por semana de media en las semanas 5 a 8 y un vídeo con 100 h en sus dos primeras semanas; lectura el 10-ene-2027).",
     "linea_base": {
       "fecha": "2026-10-28",
@@ -325,13 +325,15 @@
       },
       {
         "id": "B1",
-        "estado": "propuesto",
-        "titulo": "Línea B: «Arrorró mi niño» cantada con Gatitos y título de canción (estreno previsto el 11-dic)",
+        "estado": "en_curso",
+        "video_id": "DuaU7vw9CXs",
+        "titulo": "Línea B: «Arrorró mi niño» cantada con Gatitos y título de canción (estrenado el 11-dic, 18:00 de México)",
+        "nota_12_dic": "Subido privado el 11-dic con el workflow «Video cancion» y programado con «Aprobar video» para el 12-dic 00:00 UTC. El propietario lo publicó aunque no le gusta: las tomas casi no se mueven. El siguiente vídeo de canción tendrá movimiento que siga la letra.",
         "hipotesis": "Desde el 10-nov YouTube no prueba los estrenos (0 vistas por recomendados) y todos sonaban con la misma nana; los vecinos que nos recomendaban en agosto-septiembre eran canciones cantadas en español. Una canción de cuna conocida, cantada, con su nombre en el título y un audio nuevo, puede volver a recibir la tanda de prueba y llegar al público hispano.",
         "accion": "Vídeo de 2:25 con «Arrorró mi niño» (letra tradicional, ElevenLabs Music, -15 LUFS) sobre 14 tomas de 7 clips de Gatitos del 5-oct (0 créditos). Título «Arrorró mi Niño 🐱 Canción de Cuna para Dormir Bebés», solo en español, marca de IA. Paquete: metadata/cancion_arrorro_gatitos/. Se sube con el workflow «Video cancion» y se estrena con «Aprobar video» (viernes 18:00 de México). Al subirlo se apunta aquí el video_id y el estado pasa a en_curso.",
         "metrica": "vistas por recomendados y retención a los 20 s a los 7 días (Studio y data/retencion_diaria.csv); países de las vistas (estudio de alcance)",
         "criterio": "Puerta G2 del plan de reactivación: a los 7 días, ≥ 300 vistas por recomendados y ≥ 55 % a los 20 s. Si no, la línea B termina.",
-        "lectura": "7 días tras el estreno (18-dic si sale el 11-dic)",
+        "lectura": "18-dic (7 días tras el estreno del 11-dic)",
         "limite": "Cambian a la vez la canción, el título y la duración (2:25 frente a 4 min): si arranca, no se sabrá cuál de las tres pesa. La melodía es la de la IA, no necesariamente la tradicional."
       }
     ],
@@ -339,16 +341,6 @@
     "regla_de_lectura": "Un cambio solo se da por bueno si mejora la retención con una mezcla de fuentes parecida (columnas pct_recomendados y pct_busqueda): si el vídeo cambia de dónde llega el público, no se puede atribuir. Desde el 30-oct también cuenta el país: la medición diaria guarda pct_hispano, seg_hispano y seg_resto (agente_retencion.py); un vídeo que llegue sobre todo a países no hispanohablantes (como el Búhos 10 min) retiene menos con cualquier audio, así que solo se comparan vídeos con pct_hispano parecido y, si no lo es, se comparan seg_hispano entre sí."
   },
   "retencion_diaria": [
-    {
-      "fecha": "2026-11-10",
-      "videos": 5,
-      "ret_10s": 75.6,
-      "ret_20s": 52.0,
-      "ret_60s": 22.9,
-      "seg_por_visita": 53.2,
-      "pct_recomendados": 85.0,
-      "pct_busqueda_y_listas": 5.9
-    },
     {
       "fecha": "2026-11-11",
       "videos": 5,
@@ -638,6 +630,16 @@
       "seg_por_visita": 171.5,
       "pct_recomendados": 89.8,
       "pct_busqueda_y_listas": 1.6
+    },
+    {
+      "fecha": "2026-12-12",
+      "videos": 2,
+      "ret_10s": 94.2,
+      "ret_20s": 79.8,
+      "ret_60s": 65.7,
+      "seg_por_visita": 171.5,
+      "pct_recomendados": 89.6,
+      "pct_busqueda_y_listas": 1.8
     }
   ],
   "competencia": {
@@ -799,6 +801,12 @@
   },
   "actividad_agentes": [
     {
+      "fecha_utc": "2026-12-12T01:20:23Z",
+      "agente": "Medición diaria de retención",
+      "resultado": "ok",
+      "resumen": "2 vídeos medidos el 2026-12-12: retención media 94.2 % a 10 s, 79.8 % a 20 s y 65.7 % a 60 s (meta del plan: 58 % y 28 %)."
+    },
+    {
       "fecha_utc": "2026-12-11T01:21:00Z",
       "agente": "Medición diaria de retención",
       "resultado": "ok",
@@ -881,12 +889,6 @@
       "agente": "Pulso de la competencia",
       "resultado": "ok",
       "resumen": "12 canales vigilados. 9 de 12 canales de referencia subieron algún vídeo en los últimos 7 días; 6 subieron dos o más (nosotros: uno por semana)."
-    },
-    {
-      "fecha_utc": "2026-12-02T05:37:06Z",
-      "agente": "Medición diaria de retención",
-      "resultado": "ok",
-      "resumen": "2 vídeos medidos el 2026-12-02: retención media 94.2 % a 10 s, 79.8 % a 20 s y 65.5 % a 60 s (meta del plan: 58 % y 28 %)."
     }
   ],
   "agentes": [
@@ -977,12 +979,12 @@
       ],
       "salidas": "Reels en Instagram y data/instagram_log.csv",
       "gasta_creditos": false,
-      "estado": "ok",
-      "detalle": "Último run correcto.",
+      "estado": "alerta",
+      "detalle": "El último run falló.",
       "ultima_actividad": "2026-10-26T20:19:25Z",
       "ultimo_run": {
-        "estado": "success",
-        "fecha": "2026-12-11T07:28:00Z",
+        "estado": "failure",
+        "fecha": "2026-12-12T07:24:10Z",
         "evento": "schedule"
       }
     },
@@ -1043,8 +1045,8 @@
       "ultima_actividad": null,
       "ultimo_run": {
         "estado": "in_progress",
-        "fecha": "2026-12-12T00:40:56Z",
-        "evento": "schedule"
+        "fecha": "2026-12-12T13:04:01Z",
+        "evento": "push"
       }
     },
     {
@@ -1111,10 +1113,10 @@
       "gasta_creditos": false,
       "estado": "ok",
       "detalle": "Último run correcto.",
-      "ultima_actividad": "2026-12-11T01:21:00Z",
+      "ultima_actividad": "2026-12-12T01:20:23Z",
       "ultimo_run": {
         "estado": "success",
-        "fecha": "2026-12-11T01:21:07Z",
+        "fecha": "2026-12-12T01:20:29Z",
         "evento": "schedule"
       }
     },
@@ -1132,10 +1134,10 @@
       "gasta_creditos": false,
       "estado": "ok",
       "detalle": "Último run correcto.",
-      "ultima_actividad": "2026-12-11T01:21:00Z",
+      "ultima_actividad": "2026-12-12T01:20:23Z",
       "ultimo_run": {
         "estado": "success",
-        "fecha": "2026-12-11T01:21:07Z",
+        "fecha": "2026-12-12T01:20:29Z",
         "evento": "schedule"
       }
     },
@@ -1153,10 +1155,10 @@
       "gasta_creditos": false,
       "estado": "ok",
       "detalle": "Último run correcto.",
-      "ultima_actividad": "2026-12-11",
+      "ultima_actividad": "2026-12-12",
       "ultimo_run": {
         "estado": "success",
-        "fecha": "2026-12-11T01:21:07Z",
+        "fecha": "2026-12-12T01:20:29Z",
         "evento": "schedule"
       }
     }
@@ -1165,7 +1167,8 @@
     "pausado": 1,
     "en_espera": 3,
     "bajo_demanda": 3,
-    "ok": 7
+    "alerta": 1,
+    "ok": 6
   },
   "horas": {
     "objetivo_h": 4000,
@@ -1299,8 +1302,8 @@
       },
       {
         "nombre": "Sin enlace",
-        "vistas": 96,
-        "horas": 1.7,
+        "vistas": 95,
+        "horas": 1.6,
         "seg_por_vista": 62
       },
       {
@@ -1495,7 +1498,7 @@
     "titulo": "Arrorró mi Niño 🐱 Canción de Cuna para Dormir Bebés",
     "publicado": "2026-12-12T00:00:22Z",
     "url": "https://www.youtube.com/watch?v=DuaU7vw9CXs",
-    "visitas_totales": 0,
+    "visitas_totales": 1,
     "visitas_diarias": [],
     "nota": "YouTube Analytics va con 1-2 días de retraso: los últimos días pueden estar incompletos."
   },
