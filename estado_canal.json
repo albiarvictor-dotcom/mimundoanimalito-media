@@ -1,5 +1,5 @@
 {
-  "actualizado_utc": "2026-12-13T19:41:45Z",
+  "actualizado_utc": "2026-12-13T22:59:17Z",
   "datos_youtube": true,
   "franja_estreno": {
     "dia": "viernes",
@@ -35,14 +35,14 @@
     {
       "id": "horas",
       "titulo": "Horas de visualización (12 meses)",
-      "valor": "1.222,5 de 4.000 h (30,6 %)",
-      "detalle": "Últimas 4 semanas: 51,8 h. Hacen falta unas 333 h al mes.",
+      "valor": "1.223,4 de 4.000 h (30,6 %)",
+      "detalle": "Últimas 4 semanas: 52,7 h. Hacen falta unas 333 h al mes.",
       "estado": "atencion"
     },
     {
       "id": "seg_por_vista",
       "titulo": "Segundos vistos por visita (4 semanas)",
-      "valor": "297 s",
+      "valor": "294 s",
       "detalle": "Los de más de 15 min dan 89 s por visita y los de hasta 5 min 34 s.",
       "estado": "atencion"
     },
@@ -1045,8 +1045,8 @@
       "ultima_actividad": null,
       "ultimo_run": {
         "estado": "in_progress",
-        "fecha": "2026-12-13T19:41:08Z",
-        "evento": "push"
+        "fecha": "2026-12-13T22:58:43Z",
+        "evento": "schedule"
       }
     },
     {
@@ -1172,15 +1172,15 @@
   },
   "horas": {
     "objetivo_h": 4000,
-    "horas_365d": 1222.5,
+    "horas_365d": 1223.4,
     "pct_objetivo": 30.6,
-    "faltan_h": 2777.5,
-    "horas_28d": 51.8,
-    "horas_7d": 1.8,
-    "ritmo_anual_h": 675,
-    "veces_hasta_objetivo": 5.9,
+    "faltan_h": 2776.6,
+    "horas_28d": 52.7,
+    "horas_7d": 2.7,
+    "ritmo_anual_h": 687,
+    "veces_hasta_objetivo": 5.8,
     "horas_mes_necesarias": 333,
-    "seg_por_vista_28d": 297,
+    "seg_por_vista_28d": 294,
     "meses": [
       {
         "mes": "2026-01",
@@ -1239,32 +1239,32 @@
       },
       {
         "mes": "2026-12",
-        "vistas": 105,
-        "horas": 4.8
+        "vistas": 121,
+        "horas": 5.7
       }
     ],
     "por_formato": [
       {
         "formato": "hasta 5 min",
         "videos": 33,
-        "vistas": 51602,
-        "horas": 492.8,
+        "vistas": 51614,
+        "horas": 493.1,
         "seg_por_vista": 34,
         "horas_por_video": 14.9
       },
       {
         "formato": "de 6 a 15 min",
         "videos": 7,
-        "vistas": 48767,
-        "horas": 254.0,
+        "vistas": 48769,
+        "horas": 254.2,
         "seg_por_vista": 19,
         "horas_por_video": 36.3
       },
       {
         "formato": "más de 15 min",
         "videos": 9,
-        "vistas": 19116,
-        "horas": 470.8,
+        "vistas": 19117,
+        "horas": 471.0,
         "seg_por_vista": 89,
         "horas_por_video": 52.3
       }
@@ -1278,9 +1278,9 @@
       },
       {
         "nombre": "Búsqueda de YouTube",
-        "vistas": 1024,
-        "horas": 40.4,
-        "seg_por_vista": 151
+        "vistas": 1035,
+        "horas": 41.2,
+        "seg_por_vista": 152
       },
       {
         "nombre": "Listas de reproducción",
@@ -1290,14 +1290,14 @@
       },
       {
         "nombre": "Suscriptores",
-        "vistas": 289,
+        "vistas": 290,
         "horas": 7.2,
         "seg_por_vista": 67
       },
       {
         "nombre": "Otras páginas de YouTube",
-        "vistas": 161,
-        "horas": 7.1,
+        "vistas": 164,
+        "horas": 7.2,
         "seg_por_vista": 152
       },
       {
@@ -1328,21 +1328,21 @@
     "por_dispositivo_365d": [
       {
         "nombre": "Móvil",
-        "vistas": 73009,
-        "horas": 904.7,
+        "vistas": 73016,
+        "horas": 904.8,
         "seg_por_vista": 49
       },
       {
         "nombre": "Televisión",
-        "vistas": 43431,
-        "horas": 241.6,
+        "vistas": 43437,
+        "horas": 242.2,
         "seg_por_vista": 105
       },
       {
         "nombre": "Tableta",
-        "vistas": 2560,
-        "horas": 45.4,
-        "seg_por_vista": 84
+        "vistas": 2563,
+        "horas": 45.8,
+        "seg_por_vista": 85
       },
       {
         "nombre": "Ordenador",
@@ -1356,9 +1356,9 @@
         "titulo": "🐻 Ositos Durmiendo 😴 | Canción Relajante para Dormir Bebés - Ruido Blanco | Mi Mundo Animalito",
         "publicado": "2026-03-16",
         "duracion_s": 1216,
-        "vistas": 17421,
-        "minutos": 22195,
-        "horas": 369.9,
+        "vistas": 17422,
+        "minutos": 22211,
+        "horas": 370.2,
         "seg_por_vista": 76
       },
       {
@@ -1374,9 +1374,9 @@
         "titulo": "🐿️ Ardillas Durmiendo en el Bosque Otoñal (10 min) 😴 | Ruido Blanco y Música Relajante para Bebés",
         "publicado": "2026-02-05",
         "duracion_s": 585,
-        "vistas": 46104,
-        "minutos": 10392,
-        "horas": 173.2,
+        "vistas": 46106,
+        "minutos": 10408,
+        "horas": 173.5,
         "seg_por_vista": 54
       },
       {
@@ -1401,9 +1401,9 @@
         "titulo": "🐰 Conejitos Durmiendo 😴 | Canción Relajante para Dormir Bebés | Mi Mundo Animalito",
         "publicado": "2026-01-05",
         "duracion_s": 229,
-        "vistas": 2893,
-        "minutos": 2836,
-        "horas": 47.3,
+        "vistas": 2901,
+        "minutos": 2857,
+        "horas": 47.6,
         "seg_por_vista": 65
       },
       {
