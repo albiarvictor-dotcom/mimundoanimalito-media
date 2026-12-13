@@ -1,5 +1,5 @@
 {
-  "actualizado_utc": "2026-12-12T23:16:10Z",
+  "actualizado_utc": "2026-12-13T19:41:45Z",
   "datos_youtube": true,
   "franja_estreno": {
     "dia": "viernes",
@@ -27,7 +27,7 @@
       },
       {
         "titulo": "Qué hay que tratar",
-        "texto": "1) Cerrar la prueba del maratón de ardillas en pantalla oscura: no arrancó (4 vistas), y su criterio dice que se dejan los maratones. 2) Decidir el vídeo de canción del domingo 13 de diciembre, esta vez con movimiento: «Arrorró mi niño», cantada, con gatitos, se estrenó el viernes 11 y se lee el 18. 3) Medir el vídeo de 1 hora del canal Mascotas; el canal Canciones queda congelado hasta enero. 4) Cerrar las lecturas vencidas de los experimentos y decidir qué enseña esta app. 5) Arreglar o pausar los reels de Instagram, que no salen con éxito desde el 26 de octubre."
+        "texto": "1) Cerrar la prueba del maratón de ardillas en pantalla oscura: no arrancó (4 vistas), y su criterio dice que se dejan los maratones. 2) Decidir el vídeo de canción del domingo 13 de diciembre, esta vez con movimiento: «Arrorró mi niño», cantada, con gatitos, se estrenó el viernes 11 y se lee el 18. 3) Medir el vídeo de 1 hora del canal Mascotas; el canal Canciones queda congelado hasta enero. 4) Cerrar las lecturas vencidas de los experimentos y decidir qué enseña esta app. 5) Volver a conectar la cuenta de Instagram en Composio para que salgan los reels: se decidió arreglarlos y el código ya está listo."
       }
     ]
   },
@@ -36,13 +36,13 @@
       "id": "horas",
       "titulo": "Horas de visualización (12 meses)",
       "valor": "1.222,5 de 4.000 h (30,6 %)",
-      "detalle": "Últimas 4 semanas: 64,1 h. Hacen falta unas 333 h al mes.",
+      "detalle": "Últimas 4 semanas: 51,8 h. Hacen falta unas 333 h al mes.",
       "estado": "atencion"
     },
     {
       "id": "seg_por_vista",
       "titulo": "Segundos vistos por visita (4 semanas)",
-      "valor": "243 s",
+      "valor": "297 s",
       "detalle": "Los de más de 15 min dan 89 s por visita y los de hasta 5 min 34 s.",
       "estado": "atencion"
     },
@@ -120,7 +120,7 @@
       "id": "instagram",
       "titulo": "Reels de Instagram",
       "valor": null,
-      "detalle": "No se publica ninguno con éxito desde el 26-oct; desde el 22-nov falla el paso de publicación por la configuración de la conexión. Falta decidir si se arregla o se pausa el job diario.",
+      "detalle": "No se publica ninguno con éxito desde el 26-oct. Se arregla (decisión del 12-dic): el código ya dice qué cuenta usar y comprueba que es la del canal; falta volver a conectar la cuenta en Composio, porque su sesión caducó.",
       "estado": "alerta"
     },
     {
@@ -801,6 +801,12 @@
   },
   "actividad_agentes": [
     {
+      "fecha_utc": "2026-12-12T23:54:29Z",
+      "agente": "Medición diaria de retención",
+      "resultado": "ok",
+      "resumen": "2 vídeos medidos el 2026-12-12: retención media 94.2 % a 10 s, 79.8 % a 20 s y 65.7 % a 60 s (meta del plan: 58 % y 28 %)."
+    },
+    {
       "fecha_utc": "2026-12-12T01:20:23Z",
       "agente": "Medición diaria de retención",
       "resultado": "ok",
@@ -883,12 +889,6 @@
       "agente": "Medición diaria de retención",
       "resultado": "ok",
       "resumen": "2 vídeos medidos el 2026-12-03: retención media 94.2 % a 10 s, 79.8 % a 20 s y 65.5 % a 60 s (meta del plan: 58 % y 28 %)."
-    },
-    {
-      "fecha_utc": "2026-12-03T10:02:47Z",
-      "agente": "Pulso de la competencia",
-      "resultado": "ok",
-      "resumen": "12 canales vigilados. 9 de 12 canales de referencia subieron algún vídeo en los últimos 7 días; 6 subieron dos o más (nosotros: uno por semana)."
     }
   ],
   "agentes": [
@@ -984,7 +984,7 @@
       "ultima_actividad": "2026-10-26T20:19:25Z",
       "ultimo_run": {
         "estado": "failure",
-        "fecha": "2026-12-12T07:24:10Z",
+        "fecha": "2026-12-13T05:49:38Z",
         "evento": "schedule"
       }
     },
@@ -1045,8 +1045,8 @@
       "ultima_actividad": null,
       "ultimo_run": {
         "estado": "in_progress",
-        "fecha": "2026-12-12T23:15:38Z",
-        "evento": "schedule"
+        "fecha": "2026-12-13T19:41:08Z",
+        "evento": "push"
       }
     },
     {
@@ -1113,10 +1113,10 @@
       "gasta_creditos": false,
       "estado": "ok",
       "detalle": "Último run correcto.",
-      "ultima_actividad": "2026-12-12T01:20:23Z",
+      "ultima_actividad": "2026-12-12T23:54:29Z",
       "ultimo_run": {
         "estado": "success",
-        "fecha": "2026-12-12T01:20:29Z",
+        "fecha": "2026-12-12T23:54:34Z",
         "evento": "schedule"
       }
     },
@@ -1134,10 +1134,10 @@
       "gasta_creditos": false,
       "estado": "ok",
       "detalle": "Último run correcto.",
-      "ultima_actividad": "2026-12-12T01:20:23Z",
+      "ultima_actividad": "2026-12-12T23:54:29Z",
       "ultimo_run": {
         "estado": "success",
-        "fecha": "2026-12-12T01:20:29Z",
+        "fecha": "2026-12-12T23:54:34Z",
         "evento": "schedule"
       }
     },
@@ -1158,7 +1158,7 @@
       "ultima_actividad": "2026-12-12",
       "ultimo_run": {
         "estado": "success",
-        "fecha": "2026-12-12T01:20:29Z",
+        "fecha": "2026-12-12T23:54:34Z",
         "evento": "schedule"
       }
     }
@@ -1175,12 +1175,12 @@
     "horas_365d": 1222.5,
     "pct_objetivo": 30.6,
     "faltan_h": 2777.5,
-    "horas_28d": 64.1,
-    "horas_7d": 2.3,
-    "ritmo_anual_h": 836,
-    "veces_hasta_objetivo": 4.8,
+    "horas_28d": 51.8,
+    "horas_7d": 1.8,
+    "ritmo_anual_h": 675,
+    "veces_hasta_objetivo": 5.9,
     "horas_mes_necesarias": 333,
-    "seg_por_vista_28d": 243,
+    "seg_por_vista_28d": 297,
     "meses": [
       {
         "mes": "2026-01",
@@ -1272,39 +1272,39 @@
     "por_fuente_90d": [
       {
         "nombre": "Recomendados",
-        "vistas": 4346,
-        "horas": 113.9,
-        "seg_por_vista": 88
+        "vistas": 4333,
+        "horas": 113.8,
+        "seg_por_vista": 89
       },
       {
         "nombre": "Búsqueda de YouTube",
-        "vistas": 1036,
-        "horas": 40.9,
+        "vistas": 1024,
+        "horas": 40.4,
         "seg_por_vista": 151
       },
       {
         "nombre": "Listas de reproducción",
-        "vistas": 195,
-        "horas": 14.6,
+        "vistas": 191,
+        "horas": 14.3,
         "seg_por_vista": 279
       },
       {
         "nombre": "Suscriptores",
-        "vistas": 291,
+        "vistas": 289,
         "horas": 7.2,
-        "seg_por_vista": 66
+        "seg_por_vista": 67
       },
       {
         "nombre": "Otras páginas de YouTube",
-        "vistas": 164,
+        "vistas": 161,
         "horas": 7.1,
-        "seg_por_vista": 150
+        "seg_por_vista": 152
       },
       {
         "nombre": "Sin enlace",
-        "vistas": 96,
+        "vistas": 95,
         "horas": 1.6,
-        "seg_por_vista": 61
+        "seg_por_vista": 62
       },
       {
         "nombre": "Enlaces externos",
@@ -1320,9 +1320,9 @@
       },
       {
         "nombre": "Shorts",
-        "vistas": 42,
+        "vistas": 41,
         "horas": 0.1,
-        "seg_por_vista": 20
+        "seg_por_vista": 21
       }
     ],
     "por_dispositivo_365d": [
@@ -1482,15 +1482,6 @@
       "estreno_utc": "2026-11-28T00:00:17Z",
       "video_id": "OhBLH4gZRJo",
       "url": "https://www.youtube.com/watch?v=OhBLH4gZRJo"
-    },
-    {
-      "animal": "Buhos",
-      "estado": "publicado",
-      "duracion_min": 120,
-      "semana": "Sem47",
-      "estreno_utc": "2026-11-22T00:00:06Z",
-      "video_id": "8FpIJk3umS0",
-      "url": "https://www.youtube.com/watch?v=8FpIJk3umS0"
     }
   ],
   "ultimo_video": {
@@ -1498,7 +1489,7 @@
     "titulo": "Arrorró mi Niño 🐱 Canción de Cuna para Dormir Bebés",
     "publicado": "2026-12-12T00:00:22Z",
     "url": "https://www.youtube.com/watch?v=DuaU7vw9CXs",
-    "visitas_totales": 2,
+    "visitas_totales": 3,
     "visitas_diarias": [],
     "nota": "YouTube Analytics va con 1-2 días de retraso: los últimos días pueden estar incompletos."
   },
