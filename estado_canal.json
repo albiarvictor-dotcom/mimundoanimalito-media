@@ -1,5 +1,5 @@
 {
-  "actualizado_utc": "2026-12-16T03:02:19Z",
+  "actualizado_utc": "2026-12-16T18:10:38Z",
   "datos_youtube": true,
   "franja_estreno": {
     "dia": "viernes",
@@ -50,7 +50,7 @@
       "id": "plan_retencion",
       "titulo": "Retención a 20 s (plan de retención)",
       "valor": "79,8 % · meta 58 % · base 50,8 %",
-      "detalle": "A 10 s: 94,2 %. A 60 s: 65,6 % (meta 28 %). 2 vídeos medidos el 2026-12-15; recomendados 89 % de las vistas (+0,0 pp frente a la medición anterior).",
+      "detalle": "A 10 s: 94,2 %. A 60 s: 65,6 % (meta 28 %). 2 vídeos medidos el 2026-12-16; recomendados 89 % de las vistas (+0,0 pp frente a la medición anterior).",
       "estado": "ok"
     },
     {
@@ -70,8 +70,8 @@
     {
       "id": "actividad",
       "titulo": "Actividad de los agentes",
-      "valor": "9 tarea(s) en 7 días",
-      "detalle": "Última: Medición diaria de retención (2026-12-15): 2 vídeos medidos el 2026-12-15: retención media 94.2 % a 10 s, 79.8 % a 20 s y 65.6 % a 60 s (meta del plan: 58 % y 28 %).",
+      "valor": "11 tarea(s) en 7 días",
+      "detalle": "Última: Medición diaria de retención (2026-12-16): 2 vídeos medidos el 2026-12-16: retención media 94.2 % a 10 s, 79.8 % a 20 s y 65.6 % a 60 s (meta del plan: 58 % y 28 %).",
       "estado": "ok"
     },
     {
@@ -341,16 +341,6 @@
     "regla_de_lectura": "Un cambio solo se da por bueno si mejora la retención con una mezcla de fuentes parecida (columnas pct_recomendados y pct_busqueda): si el vídeo cambia de dónde llega el público, no se puede atribuir. Desde el 30-oct también cuenta el país: la medición diaria guarda pct_hispano, seg_hispano y seg_resto (agente_retencion.py); un vídeo que llegue sobre todo a países no hispanohablantes (como el Búhos 10 min) retiene menos con cualquier audio, así que solo se comparan vídeos con pct_hispano parecido y, si no lo es, se comparan seg_hispano entre sí."
   },
   "retencion_diaria": [
-    {
-      "fecha": "2026-11-13",
-      "videos": 5,
-      "ret_10s": 76.2,
-      "ret_20s": 52.8,
-      "ret_60s": 23.9,
-      "seg_por_visita": 53.8,
-      "pct_recomendados": 84.9,
-      "pct_busqueda_y_listas": 5.7
-    },
     {
       "fecha": "2026-11-14",
       "videos": 5,
@@ -640,6 +630,16 @@
       "seg_por_visita": 171.5,
       "pct_recomendados": 89.4,
       "pct_busqueda_y_listas": 1.9
+    },
+    {
+      "fecha": "2026-12-16",
+      "videos": 2,
+      "ret_10s": 94.2,
+      "ret_20s": 79.8,
+      "ret_60s": 65.6,
+      "seg_por_visita": 171.5,
+      "pct_recomendados": 89.4,
+      "pct_busqueda_y_listas": 1.9
     }
   ],
   "competencia": {
@@ -801,6 +801,18 @@
   },
   "actividad_agentes": [
     {
+      "fecha_utc": "2026-12-16T03:37:18Z",
+      "agente": "Medición diaria de retención",
+      "resultado": "ok",
+      "resumen": "2 vídeos medidos el 2026-12-16: retención media 94.2 % a 10 s, 79.8 % a 20 s y 65.6 % a 60 s (meta del plan: 58 % y 28 %)."
+    },
+    {
+      "fecha_utc": "2026-12-16T03:37:14Z",
+      "agente": "Propuesta de mejoras",
+      "resultado": "ok",
+      "resumen": "Propuesta nueva: propuesta_mejoras_2026-12-16.md."
+    },
+    {
       "fecha_utc": "2026-12-15T04:47:45Z",
       "agente": "Medición diaria de retención",
       "resultado": "ok",
@@ -877,18 +889,6 @@
       "agente": "Pulso de la competencia",
       "resultado": "ok",
       "resumen": "12 canales vigilados. 8 de 12 canales de referencia subieron algún vídeo en los últimos 7 días; 6 subieron dos o más (nosotros: uno por semana)."
-    },
-    {
-      "fecha_utc": "2026-12-06T16:55:38Z",
-      "agente": "Medición diaria de retención",
-      "resultado": "ok",
-      "resumen": "2 vídeos medidos el 2026-12-06: retención media 94.2 % a 10 s, 79.8 % a 20 s y 65.5 % a 60 s (meta del plan: 58 % y 28 %)."
-    },
-    {
-      "fecha_utc": "2026-12-05T16:56:46Z",
-      "agente": "Medición diaria de retención",
-      "resultado": "ok",
-      "resumen": "2 vídeos medidos el 2026-12-05: retención media 94.2 % a 10 s, 79.8 % a 20 s y 65.5 % a 60 s (meta del plan: 58 % y 28 %)."
     }
   ],
   "agentes": [
@@ -984,7 +984,7 @@
       "ultima_actividad": "2026-10-26T20:19:25Z",
       "ultimo_run": {
         "estado": "failure",
-        "fecha": "2026-12-15T11:50:37Z",
+        "fecha": "2026-12-16T07:17:32Z",
         "evento": "schedule"
       }
     },
@@ -1022,7 +1022,7 @@
       "gasta_creditos": false,
       "estado": "ok",
       "detalle": "Último run correcto.",
-      "ultima_actividad": "2026-12-14",
+      "ultima_actividad": "2026-12-16",
       "ultimo_run": {
         "estado": "success",
         "fecha": "2026-12-14T00:38:28Z",
@@ -1045,7 +1045,7 @@
       "ultima_actividad": null,
       "ultimo_run": {
         "estado": "in_progress",
-        "fecha": "2026-12-16T03:01:46Z",
+        "fecha": "2026-12-16T18:10:04Z",
         "evento": "schedule"
       }
     },
@@ -1113,10 +1113,10 @@
       "gasta_creditos": false,
       "estado": "ok",
       "detalle": "Último run correcto.",
-      "ultima_actividad": "2026-12-15T04:47:45Z",
+      "ultima_actividad": "2026-12-16T03:37:18Z",
       "ultimo_run": {
         "estado": "success",
-        "fecha": "2026-12-15T04:47:51Z",
+        "fecha": "2026-12-16T03:37:24Z",
         "evento": "schedule"
       }
     },
@@ -1134,10 +1134,10 @@
       "gasta_creditos": false,
       "estado": "ok",
       "detalle": "Último run correcto.",
-      "ultima_actividad": "2026-12-15T04:47:45Z",
+      "ultima_actividad": "2026-12-16T03:37:18Z",
       "ultimo_run": {
         "estado": "success",
-        "fecha": "2026-12-15T04:47:51Z",
+        "fecha": "2026-12-16T03:37:24Z",
         "evento": "schedule"
       }
     },
@@ -1155,10 +1155,10 @@
       "gasta_creditos": false,
       "estado": "ok",
       "detalle": "Último run correcto.",
-      "ultima_actividad": "2026-12-15",
+      "ultima_actividad": "2026-12-16",
       "ultimo_run": {
         "estado": "success",
-        "fecha": "2026-12-15T04:47:51Z",
+        "fecha": "2026-12-16T03:37:24Z",
         "evento": "schedule"
       }
     }
