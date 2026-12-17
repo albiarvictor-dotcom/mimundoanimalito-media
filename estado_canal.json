@@ -1,5 +1,5 @@
 {
-  "actualizado_utc": "2026-12-17T14:30:48Z",
+  "actualizado_utc": "2026-12-17T23:43:44Z",
   "datos_youtube": true,
   "franja_estreno": {
     "dia": "viernes",
@@ -7,7 +7,7 @@
     "zona": "America/Mexico_City"
   },
   "punto_de_partida": {
-    "actualizado": "2026-12-12",
+    "actualizado": "2026-12-17",
     "puntos": [
       {
         "titulo": "Qué hemos cambiado",
@@ -27,7 +27,7 @@
       },
       {
         "titulo": "Qué hay que tratar",
-        "texto": "1) Cerrar la prueba del maratón de ardillas en pantalla oscura: no arrancó (4 vistas), y su criterio dice que se dejan los maratones. 2) Decidir el vídeo de canción del domingo 13 de diciembre, esta vez con movimiento: «Arrorró mi niño», cantada, con gatitos, se estrenó el viernes 11 y se lee el 18. 3) Medir el vídeo de 1 hora del canal Mascotas; el canal Canciones queda congelado hasta enero. 4) Cerrar las lecturas vencidas de los experimentos y decidir qué enseña esta app. 5) Volver a conectar la cuenta de Instagram en Composio para que salgan los reels: se decidió arreglarlos y el código ya está listo."
+        "texto": "1) Cerrar la prueba del maratón de ardillas en pantalla oscura: no arrancó (4 vistas), y su criterio dice que se dejan los maratones. 2) Decidir el vídeo de canción con movimiento, que no llegó al domingo 13: «Arrorró mi niño», cantada, con gatitos, se estrenó el viernes 11 y se lee el 18. 3) Medir el vídeo de 1 hora del canal Mascotas; el canal Canciones queda congelado hasta enero. 4) Cerrar las lecturas vencidas de los experimentos y decidir qué enseña esta app."
       }
     ]
   },
@@ -35,8 +35,8 @@
     {
       "id": "horas",
       "titulo": "Horas de visualización (12 meses)",
-      "valor": "1.225,0 de 4.000 h (30,6 %)",
-      "detalle": "Últimas 4 semanas: 15,9 h. Hacen falta unas 333 h al mes.",
+      "valor": "1.225,3 de 4.000 h (30,6 %)",
+      "detalle": "Últimas 4 semanas: 16,3 h. Hacen falta unas 333 h al mes.",
       "estado": "atencion"
     },
     {
@@ -50,7 +50,7 @@
       "id": "plan_retencion",
       "titulo": "Retención a 20 s (plan de retención)",
       "valor": "79,8 % · meta 58 % · base 50,8 %",
-      "detalle": "A 10 s: 94,2 %. A 60 s: 65,6 % (meta 28 %). 2 vídeos medidos el 2026-12-16; recomendados 89 % de las vistas (+0,0 pp frente a la medición anterior).",
+      "detalle": "A 10 s: 94,2 %. A 60 s: 65,6 % (meta 28 %). 2 vídeos medidos el 2026-12-17; recomendados 89 % de las vistas (+0,0 pp frente a la medición anterior).",
       "estado": "ok"
     },
     {
@@ -63,23 +63,23 @@
     {
       "id": "test_largo",
       "titulo": "Prueba del formato largo: Búhos 10 min",
-      "valor": "765 vistas · 66 s por visita · 52,6 % a los 20 s",
+      "valor": "769 vistas · 66 s por visita · 52,5 % a los 20 s",
       "detalle": "Ya toca decidir (lectura a los 7 días). A los 7 días: al menos 300 vistas por recomendados y más del 55 % de retención a los 20 s para hacer 3 vídeos largos más.",
       "estado": "atencion"
     },
     {
       "id": "actividad",
       "titulo": "Actividad de los agentes",
-      "valor": "11 tarea(s) en 7 días",
-      "detalle": "Última: Medición diaria de retención (2026-12-16): 2 vídeos medidos el 2026-12-16: retención media 94.2 % a 10 s, 79.8 % a 20 s y 65.6 % a 60 s (meta del plan: 58 % y 28 %).",
+      "valor": "13 tarea(s) en 7 días",
+      "detalle": "Última: Medición diaria de retención (2026-12-17): 2 vídeos medidos el 2026-12-17: retención media 94.2 % a 10 s, 79.8 % a 20 s y 65.6 % a 60 s (meta del plan: 58 % y 28 %).",
       "estado": "ok"
     },
     {
       "id": "competencia",
       "titulo": "Pulso de la competencia",
       "valor": null,
-      "detalle": "Último pulso hace 9 días. 8 de 12 canales de referencia subieron algún vídeo en los últimos 7 días; 6 subieron dos o más (nosotros: uno por semana). El canal con más ritmo es Soy Morita: 19 vídeos en 30 días, de unos 2.5 min.",
-      "estado": "atencion"
+      "detalle": "8 de 12 canales de referencia subieron algún vídeo en los últimos 7 días; 6 subieron dos o más (nosotros: uno por semana). El canal con más ritmo es Soy Morita: 18 vídeos en 30 días, de unos 1.4 min.",
+      "estado": "ok"
     },
     {
       "id": "arranque",
@@ -120,8 +120,8 @@
       "id": "instagram",
       "titulo": "Reels de Instagram",
       "valor": null,
-      "detalle": "No se publica ninguno con éxito desde el 26-oct. Se arregla (decisión del 12-dic): el código ya dice qué cuenta usar y comprueba que es la del canal; falta volver a conectar la cuenta en Composio, porque su sesión caducó.",
-      "estado": "alerta"
+      "detalle": "Vuelven a salir desde el 17-dic: se arregló el código y se volvió a conectar la cuenta en Composio. Ese día salieron los reels de Arrorró y de los maratones de ardillas y búhos.",
+      "estado": "ok"
     },
     {
       "id": "produccion",
@@ -341,16 +341,6 @@
     "regla_de_lectura": "Un cambio solo se da por bueno si mejora la retención con una mezcla de fuentes parecida (columnas pct_recomendados y pct_busqueda): si el vídeo cambia de dónde llega el público, no se puede atribuir. Desde el 30-oct también cuenta el país: la medición diaria guarda pct_hispano, seg_hispano y seg_resto (agente_retencion.py); un vídeo que llegue sobre todo a países no hispanohablantes (como el Búhos 10 min) retiene menos con cualquier audio, así que solo se comparan vídeos con pct_hispano parecido y, si no lo es, se comparan seg_hispano entre sí."
   },
   "retencion_diaria": [
-    {
-      "fecha": "2026-11-14",
-      "videos": 5,
-      "ret_10s": 76.2,
-      "ret_20s": 52.8,
-      "ret_60s": 23.9,
-      "seg_por_visita": 53.4,
-      "pct_recomendados": 84.9,
-      "pct_busqueda_y_listas": 5.8
-    },
     {
       "fecha": "2026-11-15",
       "videos": 5,
@@ -640,166 +630,188 @@
       "seg_por_visita": 171.5,
       "pct_recomendados": 89.4,
       "pct_busqueda_y_listas": 1.9
+    },
+    {
+      "fecha": "2026-12-17",
+      "videos": 2,
+      "ret_10s": 94.2,
+      "ret_20s": 79.8,
+      "ret_60s": 65.6,
+      "seg_por_visita": 171.5,
+      "pct_recomendados": 89.4,
+      "pct_busqueda_y_listas": 1.9
     }
   ],
   "competencia": {
-    "actualizado_utc": "2026-12-07T21:37:09Z",
+    "actualizado_utc": "2026-12-17T14:58:25Z",
     "observaciones": [
       "8 de 12 canales de referencia subieron algún vídeo en los últimos 7 días; 6 subieron dos o más (nosotros: uno por semana).",
-      "El canal con más ritmo es Soy Morita: 19 vídeos en 30 días, de unos 2.5 min.",
-      "Duración típica de lo que suben los canales activos: mediana de 4.4 min (los nuestros: 3-4 min los cortos y 9-10 min los largos).",
-      "Lo que mejor va en 14 días: «Relaxing Baby Sleep Music😴 Fall Asleep In 3 Minutes | Mom's Shhh + Lul» de Mother & Baby Sounds. 16.813 vistas (111.0 por hora. 152.7 min)."
+      "El canal con más ritmo es Soy Morita: 18 vídeos en 30 días, de unos 1.4 min.",
+      "Duración típica de lo que suben los canales activos: mediana de 4.5 min (los nuestros: 3-4 min los cortos y 9-10 min los largos).",
+      "Lo que mejor va en 14 días: «Get Your Baby to Sleep in 3 Minutes! 💛 1 Hour Relaxing Lullaby + Water» de Mother & Baby Sounds. 29.752 vistas (102.4 por hora. 61.4 min)."
     ],
     "novedades": [
       {
         "canal": "Mother & Baby Sounds",
-        "titulo": "Relaxing Baby Sleep Music😴 Fall Asleep In 3 Minutes | Mom's Shhh + Lullaby for Babies to go to sleep",
-        "publicado": "2026-12-01",
-        "vistas": 16813,
-        "vph": 111.0,
-        "duracion_min": 152.7,
-        "x_mediana": 0.6,
-        "url": "https://www.youtube.com/watch?v=8OJcfgnb23w"
+        "titulo": "Get Your Baby to Sleep in 3 Minutes! 💛 1 Hour Relaxing Lullaby + Water Sounds | Dark Screen",
+        "publicado": "2026-12-05",
+        "vistas": 29752,
+        "vph": 102.4,
+        "duracion_min": 61.4,
+        "x_mediana": 1.0,
+        "url": "https://www.youtube.com/watch?v=vAgqWR_EgKo"
+      },
+      {
+        "canal": "Polli Kidz",
+        "titulo": "Música para Dormir Bebés 🐑 Ovejitas de los Sueños | Sensorial Blanco y Negro con Piano Suave",
+        "publicado": "2026-12-08",
+        "vistas": 22381,
+        "vph": 98.2,
+        "duracion_min": 45.0,
+        "x_mediana": 16.7,
+        "url": "https://www.youtube.com/watch?v=CfzKFiCs8Is"
       },
       {
         "canal": "Mother & Baby Sounds",
         "titulo": "Baby Sleep Music to Fall Asleep In 3 Minutes! 😴 Gentle Lullaby + WaterSounds | Dark Screen",
         "publicado": "2026-12-07",
-        "vistas": 815,
-        "vph": 99.3,
+        "vistas": 18026,
+        "vph": 74.6,
         "duracion_min": 122.8,
-        "x_mediana": 0.0,
+        "x_mediana": 0.6,
         "url": "https://www.youtube.com/watch?v=5pt39_5If90"
       },
       {
         "canal": "Mother & Baby Sounds",
-        "titulo": "Get Your Baby to Sleep in 3 Minutes! 💛 1 Hour Relaxing Lullaby + Water Sounds | Dark Screen",
-        "publicado": "2026-12-05",
-        "vistas": 5588,
-        "vph": 97.7,
-        "duracion_min": 61.4,
-        "x_mediana": 0.2,
-        "url": "https://www.youtube.com/watch?v=vAgqWR_EgKo"
+        "titulo": "Baby Sleep Music😴 Fall Asleep In 3 Minutes: Mom's Shhh + Lullaby for Babies to go to sleep | 8 HOURS",
+        "publicado": "2026-12-15",
+        "vistas": 3176,
+        "vph": 63.1,
+        "duracion_min": 481.4,
+        "x_mediana": 0.1,
+        "url": "https://www.youtube.com/watch?v=Yur3kuRRMMU"
       },
       {
         "canal": "Mother & Baby Sounds",
-        "titulo": "Baby Sleep Music With Mom's Shhh & Water Sounds 💖 STOP BABY CRYING INSTANTLY | Dark Screen",
-        "publicado": "2026-11-27",
-        "vistas": 13256,
-        "vph": 53.3,
-        "duracion_min": 129.0,
-        "x_mediana": 0.5,
-        "url": "https://www.youtube.com/watch?v=bqZFBu6jDiM"
+        "titulo": "Extra Relaxing Baby Sleep Music With Water Sounds 😴 Fall Asleep in 3 Minutes! | Dark Screen",
+        "publicado": "2026-12-10",
+        "vistas": 4162,
+        "vph": 24.0,
+        "duracion_min": 181.8,
+        "x_mediana": 0.1,
+        "url": "https://www.youtube.com/watch?v=4FREjvcAK8k"
       },
       {
         "canal": "Mother & Baby Sounds",
-        "titulo": "10 HOURS Baby Sleep Music With Mom's Humming + Water Sounds ❤️FALL ASLEEP IN 3 MINUTES | Dark Screen",
-        "publicado": "2026-11-30",
-        "vistas": 7646,
-        "vph": 42.9,
-        "duracion_min": 597.0,
-        "x_mediana": 0.3,
-        "url": "https://www.youtube.com/watch?v=3iPba3Z5MNA"
-      },
-      {
-        "canal": "Mother & Baby Sounds",
-        "titulo": "BABY FALLS ASLEEP IN 3 MINUTES! 😴 Gentle Newborn Sleep Music + Womb Sounds + Shhh | Dark Screen",
-        "publicado": "2026-11-25",
-        "vistas": 8994,
-        "vph": 30.3,
-        "duracion_min": 212.8,
-        "x_mediana": 0.3,
-        "url": "https://www.youtube.com/watch?v=cMUTPhPi5xM"
+        "titulo": "BABY FALLS ASLEEP INSTANTLY 🌙 Extra Relaxing Baby Sleep Music + Water Sounds | Dark Screen",
+        "publicado": "2026-12-12",
+        "vistas": 2491,
+        "vph": 20.3,
+        "duracion_min": 151.0,
+        "x_mediana": 0.1,
+        "url": "https://www.youtube.com/watch?v=9HC5ggFzuT4"
       }
     ],
     "canales": [
       {
         "nombre": "Kidz Wonder TV Show",
-        "subidas_7d": 1,
-        "subidas_30d": 3,
-        "duracion_tipica_min": 4.4,
-        "mediana_vistas": 30357
+        "subidas_7d": 0,
+        "subidas_30d": 2,
+        "duracion_tipica_min": 5.2,
+        "mediana_vistas": 34195
       },
       {
         "nombre": "VickyLand",
         "subidas_7d": 2,
-        "subidas_30d": 8,
+        "subidas_30d": 9,
         "duracion_tipica_min": 3.2,
-        "mediana_vistas": 8876
+        "mediana_vistas": 9009
       },
       {
         "nombre": "Mother & Baby Sounds",
-        "subidas_7d": 3,
-        "subidas_30d": 12,
-        "duracion_tipica_min": 152.6,
-        "mediana_vistas": 26011
+        "subidas_7d": 2,
+        "subidas_30d": 11,
+        "duracion_tipica_min": 181.6,
+        "mediana_vistas": 29752
       },
       {
         "nombre": "Sweet Baby Dreams",
         "subidas_7d": 0,
-        "subidas_30d": 5,
-        "duracion_tipica_min": 2.0,
-        "mediana_vistas": 7533
+        "subidas_30d": 3,
+        "duracion_tipica_min": 1.2,
+        "mediana_vistas": 8191
       },
       {
         "nombre": "Little Baby Bum - Lullabies",
         "subidas_7d": 1,
         "subidas_30d": 4,
-        "duracion_tipica_min": 238.2,
-        "mediana_vistas": 6309
+        "duracion_tipica_min": 296.7,
+        "mediana_vistas": 6797
       },
       {
         "nombre": "Sueños de Luna",
         "subidas_7d": 0,
         "subidas_30d": 0,
         "duracion_tipica_min": null,
-        "mediana_vistas": 18261
+        "mediana_vistas": 19470
       },
       {
         "nombre": "Música de cuna para tus bebés",
         "subidas_7d": 0,
         "subidas_30d": 0,
         "duracion_tipica_min": null,
-        "mediana_vistas": 813
+        "mediana_vistas": 848
       },
       {
         "nombre": "LunadeBebe",
         "subidas_7d": 2,
-        "subidas_30d": 10,
-        "duracion_tipica_min": 72.5,
-        "mediana_vistas": 492
+        "subidas_30d": 9,
+        "duracion_tipica_min": 81.0,
+        "mediana_vistas": 383
       },
       {
         "nombre": "Soy Morita",
-        "subidas_7d": 5,
-        "subidas_30d": 19,
-        "duracion_tipica_min": 2.5,
-        "mediana_vistas": 84
+        "subidas_7d": 2,
+        "subidas_30d": 18,
+        "duracion_tipica_min": 1.4,
+        "mediana_vistas": 72
       },
       {
         "nombre": "Polli Kidz",
-        "subidas_7d": 3,
-        "subidas_30d": 13,
-        "duracion_tipica_min": 16.6,
-        "mediana_vistas": 1141
+        "subidas_7d": 2,
+        "subidas_30d": 14,
+        "duracion_tipica_min": 26.7,
+        "mediana_vistas": 1340
       },
       {
         "nombre": "Canta Sori",
-        "subidas_7d": 2,
-        "subidas_30d": 9,
-        "duracion_tipica_min": 2.2,
-        "mediana_vistas": 57
+        "subidas_7d": 3,
+        "subidas_30d": 11,
+        "duracion_tipica_min": 2.3,
+        "mediana_vistas": 48
       },
       {
         "nombre": "Boobalin Español",
-        "subidas_7d": 0,
-        "subidas_30d": 0,
-        "duracion_tipica_min": null,
-        "mediana_vistas": 1290
+        "subidas_7d": 1,
+        "subidas_30d": 1,
+        "duracion_tipica_min": 3.7,
+        "mediana_vistas": 1382
       }
     ]
   },
   "actividad_agentes": [
+    {
+      "fecha_utc": "2026-12-17T14:58:36Z",
+      "agente": "Medición diaria de retención",
+      "resultado": "ok",
+      "resumen": "2 vídeos medidos el 2026-12-17: retención media 94.2 % a 10 s, 79.8 % a 20 s y 65.6 % a 60 s (meta del plan: 58 % y 28 %)."
+    },
+    {
+      "fecha_utc": "2026-12-17T14:58:30Z",
+      "agente": "Pulso de la competencia",
+      "resultado": "ok",
+      "resumen": "12 canales vigilados. 8 de 12 canales de referencia subieron algún vídeo en los últimos 7 días; 6 subieron dos o más (nosotros: uno por semana)."
+    },
     {
       "fecha_utc": "2026-12-16T18:47:47Z",
       "agente": "Medición diaria de retención",
@@ -877,18 +889,6 @@
       "agente": "Propuesta de mejoras",
       "resultado": "ok",
       "resumen": "Propuesta nueva: propuesta_mejoras_2026-12-09.md."
-    },
-    {
-      "fecha_utc": "2026-12-08T20:10:28Z",
-      "agente": "Medición diaria de retención",
-      "resultado": "ok",
-      "resumen": "2 vídeos medidos el 2026-12-08: retención media 94.2 % a 10 s, 79.8 % a 20 s y 65.5 % a 60 s (meta del plan: 58 % y 28 %)."
-    },
-    {
-      "fecha_utc": "2026-12-08T20:10:24Z",
-      "agente": "Lectura de horas y retención",
-      "resultado": "ok",
-      "resumen": "96.5 h en 28 días, 3.5 h la última semana; ritmo anual 1259 h frente a 4.000 (×3.2 por debajo)."
     }
   ],
   "agentes": [
@@ -979,13 +979,13 @@
       ],
       "salidas": "Reels en Instagram y data/instagram_log.csv",
       "gasta_creditos": false,
-      "estado": "alerta",
-      "detalle": "El último run falló.",
-      "ultima_actividad": "2026-10-26T20:19:25Z",
+      "estado": "ok",
+      "detalle": "Último run correcto.",
+      "ultima_actividad": "2026-12-17T23:19:37Z",
       "ultimo_run": {
-        "estado": "failure",
-        "fecha": "2026-12-16T22:30:29Z",
-        "evento": "schedule"
+        "estado": "success",
+        "fecha": "2026-12-17T23:19:41Z",
+        "evento": "workflow_dispatch"
       }
     },
     {
@@ -1045,8 +1045,8 @@
       "ultima_actividad": null,
       "ultimo_run": {
         "estado": "in_progress",
-        "fecha": "2026-12-17T14:30:08Z",
-        "evento": "schedule"
+        "fecha": "2026-12-17T23:43:07Z",
+        "evento": "push"
       }
     },
     {
@@ -1113,10 +1113,10 @@
       "gasta_creditos": false,
       "estado": "ok",
       "detalle": "Último run correcto.",
-      "ultima_actividad": "2026-12-16T18:47:47Z",
+      "ultima_actividad": "2026-12-17T14:58:36Z",
       "ultimo_run": {
         "estado": "success",
-        "fecha": "2026-12-16T18:47:52Z",
+        "fecha": "2026-12-17T14:58:42Z",
         "evento": "schedule"
       }
     },
@@ -1134,10 +1134,10 @@
       "gasta_creditos": false,
       "estado": "ok",
       "detalle": "Último run correcto.",
-      "ultima_actividad": "2026-12-16T18:47:47Z",
+      "ultima_actividad": "2026-12-17T14:58:36Z",
       "ultimo_run": {
         "estado": "success",
-        "fecha": "2026-12-16T18:47:52Z",
+        "fecha": "2026-12-17T14:58:42Z",
         "evento": "schedule"
       }
     },
@@ -1155,10 +1155,10 @@
       "gasta_creditos": false,
       "estado": "ok",
       "detalle": "Último run correcto.",
-      "ultima_actividad": "2026-12-16",
+      "ultima_actividad": "2026-12-17",
       "ultimo_run": {
         "estado": "success",
-        "fecha": "2026-12-16T18:47:52Z",
+        "fecha": "2026-12-17T14:58:42Z",
         "evento": "schedule"
       }
     }
@@ -1167,18 +1167,17 @@
     "pausado": 1,
     "en_espera": 3,
     "bajo_demanda": 3,
-    "alerta": 1,
-    "ok": 6
+    "ok": 7
   },
   "horas": {
     "objetivo_h": 4000,
-    "horas_365d": 1225.0,
+    "horas_365d": 1225.3,
     "pct_objetivo": 30.6,
-    "faltan_h": 2775.1,
-    "horas_28d": 15.9,
-    "horas_7d": 2.7,
-    "ritmo_anual_h": 207,
-    "veces_hasta_objetivo": 19.3,
+    "faltan_h": 2774.7,
+    "horas_28d": 16.3,
+    "horas_7d": 3.1,
+    "ritmo_anual_h": 213,
+    "veces_hasta_objetivo": 18.8,
     "horas_mes_necesarias": 333,
     "seg_por_vista_28d": 142,
     "meses": [
@@ -1239,31 +1238,31 @@
       },
       {
         "mes": "2026-12",
-        "vistas": 163,
-        "horas": 7.2
+        "vistas": 175,
+        "horas": 7.5
       }
     ],
     "por_formato": [
       {
         "formato": "hasta 5 min",
         "videos": 33,
-        "vistas": 51647,
-        "horas": 493.9,
+        "vistas": 51650,
+        "horas": 494.0,
         "seg_por_vista": 34,
         "horas_por_video": 15.0
       },
       {
         "formato": "de 6 a 15 min",
         "videos": 7,
-        "vistas": 48775,
-        "horas": 254.6,
+        "vistas": 48783,
+        "horas": 254.9,
         "seg_por_vista": 19,
         "horas_por_video": 36.4
       },
       {
         "formato": "más de 15 min",
         "videos": 9,
-        "vistas": 19118,
+        "vistas": 19119,
         "horas": 471.4,
         "seg_por_vista": 89,
         "horas_por_video": 52.4
@@ -1278,33 +1277,33 @@
       },
       {
         "nombre": "Búsqueda de YouTube",
-        "vistas": 1016,
-        "horas": 40.2,
-        "seg_por_vista": 151
+        "vistas": 1021,
+        "horas": 40.4,
+        "seg_por_vista": 152
       },
       {
         "nombre": "Listas de reproducción",
-        "vistas": 183,
+        "vistas": 187,
         "horas": 13.8,
-        "seg_por_vista": 281
+        "seg_por_vista": 275
       },
       {
         "nombre": "Suscriptores",
-        "vistas": 253,
-        "horas": 7.1,
-        "seg_por_vista": 74
+        "vistas": 254,
+        "horas": 7.2,
+        "seg_por_vista": 75
       },
       {
         "nombre": "Otras páginas de YouTube",
-        "vistas": 149,
-        "horas": 7.0,
-        "seg_por_vista": 166
+        "vistas": 150,
+        "horas": 7.1,
+        "seg_por_vista": 167
       },
       {
         "nombre": "Sin enlace",
-        "vistas": 93,
+        "vistas": 94,
         "horas": 1.6,
-        "seg_por_vista": 62
+        "seg_por_vista": 61
       },
       {
         "nombre": "Enlaces externos",
@@ -1328,13 +1327,13 @@
     "por_dispositivo_365d": [
       {
         "nombre": "Móvil",
-        "vistas": 73029,
-        "horas": 905.0,
+        "vistas": 73037,
+        "horas": 905.2,
         "seg_por_vista": 49
       },
       {
         "nombre": "Televisión",
-        "vistas": 43462,
+        "vistas": 43464,
         "horas": 243.3,
         "seg_por_vista": 105
       },
@@ -1346,8 +1345,8 @@
       },
       {
         "nombre": "Ordenador",
-        "vistas": 1422,
-        "horas": 30.1,
+        "vistas": 1424,
+        "horas": 30.2,
         "seg_por_vista": 118
       }
     ],
@@ -1374,9 +1373,9 @@
         "titulo": "🐿️ Ardillas Durmiendo en el Bosque Otoñal (10 min) 😴 | Ruido Blanco y Música Relajante para Bebés",
         "publicado": "2026-02-05",
         "duracion_s": 585,
-        "vistas": 46111,
-        "minutos": 10430,
-        "horas": 173.8,
+        "vistas": 46115,
+        "minutos": 10446,
+        "horas": 174.1,
         "seg_por_vista": 54
       },
       {
@@ -1401,9 +1400,9 @@
         "titulo": "🐰 Conejitos Durmiendo 😴 | Canción Relajante para Dormir Bebés | Mi Mundo Animalito",
         "publicado": "2026-01-05",
         "duracion_s": 229,
-        "vistas": 2925,
-        "minutos": 2889,
-        "horas": 48.1,
+        "vistas": 2928,
+        "minutos": 2897,
+        "horas": 48.3,
         "seg_por_vista": 65
       },
       {
@@ -1437,10 +1436,10 @@
         "titulo": "🐨 Koalas Durmiendo 20 min 😴 | Música Relajante para Dormir Bebés | Mi Mundo Animalito 🌙",
         "publicado": "2026-06-21",
         "duracion_s": 1148,
-        "vistas": 552,
+        "vistas": 553,
         "minutos": 893,
         "horas": 14.9,
-        "seg_por_vista": 97
+        "seg_por_vista": 96
       }
     ],
     "nota": "Horas reales de YouTube Analytics. Ojo: el total de 12 meses es una ventana móvil, así que los meses buenos del principio del año irán saliendo de la cuenta."
@@ -1501,6 +1500,10 @@
       },
       {
         "dia": "2026-12-14",
+        "vistas": 0
+      },
+      {
+        "dia": "2026-12-15",
         "vistas": 0
       }
     ],
