@@ -1,5 +1,5 @@
 {
-  "actualizado_utc": "2026-12-17T23:43:44Z",
+  "actualizado_utc": "2026-12-18T14:11:06Z",
   "datos_youtube": true,
   "franja_estreno": {
     "dia": "viernes",
@@ -36,13 +36,13 @@
       "id": "horas",
       "titulo": "Horas de visualización (12 meses)",
       "valor": "1.225,3 de 4.000 h (30,6 %)",
-      "detalle": "Últimas 4 semanas: 16,3 h. Hacen falta unas 333 h al mes.",
+      "detalle": "Últimas 4 semanas: 15,6 h. Hacen falta unas 333 h al mes.",
       "estado": "atencion"
     },
     {
       "id": "seg_por_vista",
       "titulo": "Segundos vistos por visita (4 semanas)",
-      "valor": "142 s",
+      "valor": "144 s",
       "detalle": "Los de más de 15 min dan 89 s por visita y los de hasta 5 min 34 s.",
       "estado": "atencion"
     },
@@ -70,7 +70,7 @@
     {
       "id": "actividad",
       "titulo": "Actividad de los agentes",
-      "valor": "13 tarea(s) en 7 días",
+      "valor": "11 tarea(s) en 7 días",
       "detalle": "Última: Medición diaria de retención (2026-12-17): 2 vídeos medidos el 2026-12-17: retención media 94.2 % a 10 s, 79.8 % a 20 s y 65.6 % a 60 s (meta del plan: 58 % y 28 %).",
       "estado": "ok"
     },
@@ -1045,8 +1045,8 @@
       "ultima_actividad": null,
       "ultimo_run": {
         "estado": "in_progress",
-        "fecha": "2026-12-17T23:43:07Z",
-        "evento": "push"
+        "fecha": "2026-12-18T14:10:25Z",
+        "evento": "schedule"
       }
     },
     {
@@ -1174,12 +1174,12 @@
     "horas_365d": 1225.3,
     "pct_objetivo": 30.6,
     "faltan_h": 2774.7,
-    "horas_28d": 16.3,
-    "horas_7d": 3.1,
-    "ritmo_anual_h": 213,
-    "veces_hasta_objetivo": 18.8,
+    "horas_28d": 15.6,
+    "horas_7d": 2.8,
+    "ritmo_anual_h": 203,
+    "veces_hasta_objetivo": 19.7,
     "horas_mes_necesarias": 333,
-    "seg_por_vista_28d": 142,
+    "seg_por_vista_28d": 144,
     "meses": [
       {
         "mes": "2026-01",
@@ -1271,37 +1271,37 @@
     "por_fuente_90d": [
       {
         "nombre": "Recomendados",
-        "vistas": 3903,
-        "horas": 109.2,
-        "seg_por_vista": 94
+        "vistas": 3861,
+        "horas": 108.9,
+        "seg_por_vista": 95
       },
       {
         "nombre": "Búsqueda de YouTube",
-        "vistas": 1021,
-        "horas": 40.4,
-        "seg_por_vista": 152
+        "vistas": 1005,
+        "horas": 40.1,
+        "seg_por_vista": 153
       },
       {
         "nombre": "Listas de reproducción",
-        "vistas": 187,
-        "horas": 13.8,
-        "seg_por_vista": 275
+        "vistas": 185,
+        "horas": 13.5,
+        "seg_por_vista": 273
       },
       {
         "nombre": "Suscriptores",
-        "vistas": 254,
+        "vistas": 251,
         "horas": 7.2,
-        "seg_por_vista": 75
+        "seg_por_vista": 76
       },
       {
         "nombre": "Otras páginas de YouTube",
-        "vistas": 150,
-        "horas": 7.1,
-        "seg_por_vista": 167
+        "vistas": 149,
+        "horas": 7.0,
+        "seg_por_vista": 166
       },
       {
         "nombre": "Sin enlace",
-        "vistas": 94,
+        "vistas": 92,
         "horas": 1.6,
         "seg_por_vista": 61
       },
@@ -1319,7 +1319,7 @@
       },
       {
         "nombre": "Shorts",
-        "vistas": 40,
+        "vistas": 39,
         "horas": 0.1,
         "seg_por_vista": 21
       }
@@ -1488,7 +1488,7 @@
     "titulo": "Arrorró mi Niño 🐱 Canción de Cuna para Dormir Bebés",
     "publicado": "2026-12-12T00:00:22Z",
     "url": "https://www.youtube.com/watch?v=DuaU7vw9CXs",
-    "visitas_totales": 3,
+    "visitas_totales": 4,
     "visitas_diarias": [
       {
         "dia": "2026-12-12",
