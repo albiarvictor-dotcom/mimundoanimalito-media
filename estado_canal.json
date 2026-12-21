@@ -1,5 +1,5 @@
 {
-  "actualizado_utc": "2026-12-20T13:37:04Z",
+  "actualizado_utc": "2026-12-21T17:00:36Z",
   "datos_youtube": true,
   "franja_estreno": {
     "dia": "viernes",
@@ -35,22 +35,22 @@
     {
       "id": "horas",
       "titulo": "Horas de visualización (12 meses)",
-      "valor": "1.226,3 de 4.000 h (30,7 %)",
-      "detalle": "Últimas 4 semanas: 14,9 h. Hacen falta unas 333 h al mes.",
+      "valor": "1.229,6 de 4.000 h (30,7 %)",
+      "detalle": "Últimas 4 semanas: 17,7 h. Hacen falta unas 333 h al mes.",
       "estado": "atencion"
     },
     {
       "id": "seg_por_vista",
       "titulo": "Segundos vistos por visita (4 semanas)",
-      "valor": "146 s",
-      "detalle": "Los de más de 15 min dan 89 s por visita y los de hasta 5 min 34 s.",
+      "valor": "155 s",
+      "detalle": "Los de más de 15 min dan 89 s por visita y los de hasta 5 min 35 s.",
       "estado": "atencion"
     },
     {
       "id": "plan_retencion",
       "titulo": "Retención a 20 s (plan de retención)",
       "valor": "79,8 % · meta 58 % · base 50,8 %",
-      "detalle": "A 10 s: 94,2 %. A 60 s: 65,6 % (meta 28 %). 2 vídeos medidos el 2026-12-19; recomendados 89 % de las vistas (+0,0 pp frente a la medición anterior).",
+      "detalle": "A 10 s: 94,2 %. A 60 s: 65,6 % (meta 28 %). 2 vídeos medidos el 2026-12-20; recomendados 89 % de las vistas (+0,0 pp frente a la medición anterior).",
       "estado": "ok"
     },
     {
@@ -63,7 +63,7 @@
     {
       "id": "test_largo",
       "titulo": "Prueba del formato largo: Búhos 10 min",
-      "valor": "770 vistas · 66 s por visita · 52,5 % a los 20 s",
+      "valor": "771 vistas · 66 s por visita · 52,4 % a los 20 s",
       "detalle": "Ya toca decidir (lectura a los 7 días). A los 7 días: al menos 300 vistas por recomendados y más del 55 % de retención a los 20 s para hacer 3 vídeos largos más.",
       "estado": "atencion"
     },
@@ -71,7 +71,7 @@
       "id": "actividad",
       "titulo": "Actividad de los agentes",
       "valor": "12 tarea(s) en 7 días",
-      "detalle": "Última: Medición diaria de retención (2026-12-19): 2 vídeos medidos el 2026-12-19: retención media 94.2 % a 10 s, 79.8 % a 20 s y 65.6 % a 60 s (meta del plan: 58 % y 28 %).",
+      "detalle": "Última: Medición diaria de retención (2026-12-20): 2 vídeos medidos el 2026-12-20: retención media 94.2 % a 10 s, 79.8 % a 20 s y 65.6 % a 60 s (meta del plan: 58 % y 28 %).",
       "estado": "ok"
     },
     {
@@ -341,16 +341,6 @@
     "regla_de_lectura": "Un cambio solo se da por bueno si mejora la retención con una mezcla de fuentes parecida (columnas pct_recomendados y pct_busqueda): si el vídeo cambia de dónde llega el público, no se puede atribuir. Desde el 30-oct también cuenta el país: la medición diaria guarda pct_hispano, seg_hispano y seg_resto (agente_retencion.py); un vídeo que llegue sobre todo a países no hispanohablantes (como el Búhos 10 min) retiene menos con cualquier audio, así que solo se comparan vídeos con pct_hispano parecido y, si no lo es, se comparan seg_hispano entre sí."
   },
   "retencion_diaria": [
-    {
-      "fecha": "2026-11-17",
-      "videos": 3,
-      "ret_10s": 90.6,
-      "ret_20s": 71.4,
-      "ret_60s": 52.6,
-      "seg_por_visita": 110.3,
-      "pct_recomendados": 92.3,
-      "pct_busqueda_y_listas": 2.0
-    },
     {
       "fecha": "2026-11-18",
       "videos": 3,
@@ -640,6 +630,16 @@
       "seg_por_visita": 171.5,
       "pct_recomendados": 89.4,
       "pct_busqueda_y_listas": 1.9
+    },
+    {
+      "fecha": "2026-12-20",
+      "videos": 2,
+      "ret_10s": 94.2,
+      "ret_20s": 79.8,
+      "ret_60s": 65.6,
+      "seg_por_visita": 171.5,
+      "pct_recomendados": 89.4,
+      "pct_busqueda_y_listas": 1.9
     }
   ],
   "competencia": {
@@ -801,6 +801,12 @@
   },
   "actividad_agentes": [
     {
+      "fecha_utc": "2026-12-20T14:13:26Z",
+      "agente": "Medición diaria de retención",
+      "resultado": "ok",
+      "resumen": "2 vídeos medidos el 2026-12-20: retención media 94.2 % a 10 s, 79.8 % a 20 s y 65.6 % a 60 s (meta del plan: 58 % y 28 %)."
+    },
+    {
       "fecha_utc": "2026-12-19T13:57:58Z",
       "agente": "Medición diaria de retención",
       "resultado": "ok",
@@ -883,12 +889,6 @@
       "agente": "Medición diaria de retención",
       "resultado": "ok",
       "resumen": "2 vídeos medidos el 2026-12-12: retención media 94.2 % a 10 s, 79.8 % a 20 s y 65.7 % a 60 s (meta del plan: 58 % y 28 %)."
-    },
-    {
-      "fecha_utc": "2026-12-11T01:21:00Z",
-      "agente": "Medición diaria de retención",
-      "resultado": "ok",
-      "resumen": "2 vídeos medidos el 2026-12-11: retención media 94.2 % a 10 s, 79.8 % a 20 s y 65.5 % a 60 s (meta del plan: 58 % y 28 %)."
     }
   ],
   "agentes": [
@@ -984,7 +984,7 @@
       "ultima_actividad": "2026-12-17T23:19:37Z",
       "ultimo_run": {
         "estado": "success",
-        "fecha": "2026-12-19T19:00:22Z",
+        "fecha": "2026-12-20T19:02:37Z",
         "evento": "schedule"
       }
     },
@@ -1002,10 +1002,10 @@
       "gasta_creditos": false,
       "estado": "ok",
       "detalle": "Último run correcto.",
-      "ultima_actividad": "2026-12-14",
+      "ultima_actividad": "2026-12-20",
       "ultimo_run": {
         "estado": "success",
-        "fecha": "2026-12-14T00:38:28Z",
+        "fecha": "2026-12-20T15:07:11Z",
         "evento": "schedule"
       }
     },
@@ -1022,10 +1022,10 @@
       "gasta_creditos": false,
       "estado": "ok",
       "detalle": "Último run correcto.",
-      "ultima_actividad": "2026-12-16",
+      "ultima_actividad": "2026-12-20",
       "ultimo_run": {
         "estado": "success",
-        "fecha": "2026-12-14T00:38:28Z",
+        "fecha": "2026-12-20T15:07:11Z",
         "evento": "schedule"
       }
     },
@@ -1045,7 +1045,7 @@
       "ultima_actividad": null,
       "ultimo_run": {
         "estado": "in_progress",
-        "fecha": "2026-12-20T13:36:35Z",
+        "fecha": "2026-12-21T16:59:59Z",
         "evento": "schedule"
       }
     },
@@ -1113,10 +1113,10 @@
       "gasta_creditos": false,
       "estado": "ok",
       "detalle": "Último run correcto.",
-      "ultima_actividad": "2026-12-19T13:57:58Z",
+      "ultima_actividad": "2026-12-20T14:13:26Z",
       "ultimo_run": {
         "estado": "success",
-        "fecha": "2026-12-19T13:58:04Z",
+        "fecha": "2026-12-20T14:13:31Z",
         "evento": "schedule"
       }
     },
@@ -1134,10 +1134,10 @@
       "gasta_creditos": false,
       "estado": "ok",
       "detalle": "Último run correcto.",
-      "ultima_actividad": "2026-12-19T13:57:58Z",
+      "ultima_actividad": "2026-12-20T14:13:26Z",
       "ultimo_run": {
         "estado": "success",
-        "fecha": "2026-12-19T13:58:04Z",
+        "fecha": "2026-12-20T14:13:31Z",
         "evento": "schedule"
       }
     },
@@ -1155,10 +1155,10 @@
       "gasta_creditos": false,
       "estado": "ok",
       "detalle": "Último run correcto.",
-      "ultima_actividad": "2026-12-19",
+      "ultima_actividad": "2026-12-20",
       "ultimo_run": {
         "estado": "success",
-        "fecha": "2026-12-19T13:58:04Z",
+        "fecha": "2026-12-20T14:13:31Z",
         "evento": "schedule"
       }
     }
@@ -1171,15 +1171,15 @@
   },
   "horas": {
     "objetivo_h": 4000,
-    "horas_365d": 1226.3,
+    "horas_365d": 1229.6,
     "pct_objetivo": 30.7,
-    "faltan_h": 2773.7,
-    "horas_28d": 14.9,
-    "horas_7d": 2.7,
-    "ritmo_anual_h": 195,
-    "veces_hasta_objetivo": 20.5,
+    "faltan_h": 2770.4,
+    "horas_28d": 17.7,
+    "horas_7d": 5.8,
+    "ritmo_anual_h": 230,
+    "veces_hasta_objetivo": 17.4,
     "horas_mes_necesarias": 333,
-    "seg_por_vista_28d": 146,
+    "seg_por_vista_28d": 155,
     "meses": [
       {
         "mes": "2026-01",
@@ -1238,32 +1238,32 @@
       },
       {
         "mes": "2026-12",
-        "vistas": 195,
-        "horas": 8.5
+        "vistas": 253,
+        "horas": 11.8
       }
     ],
     "por_formato": [
       {
         "formato": "hasta 5 min",
-        "videos": 33,
-        "vistas": 51665,
-        "horas": 494.3,
-        "seg_por_vista": 34,
-        "horas_por_video": 15.0
+        "videos": 34,
+        "vistas": 51805,
+        "horas": 497.1,
+        "seg_por_vista": 35,
+        "horas_por_video": 14.6
       },
       {
         "formato": "de 6 a 15 min",
         "videos": 7,
-        "vistas": 48788,
-        "horas": 255.6,
+        "vistas": 48793,
+        "horas": 255.9,
         "seg_por_vista": 19,
-        "horas_por_video": 36.5
+        "horas_por_video": 36.6
       },
       {
         "formato": "más de 15 min",
         "videos": 9,
-        "vistas": 19119,
-        "horas": 471.4,
+        "vistas": 19123,
+        "horas": 471.8,
         "seg_por_vista": 89,
         "horas_por_video": 52.4
       }
@@ -1271,33 +1271,39 @@
     "por_fuente_90d": [
       {
         "nombre": "Recomendados",
-        "vistas": 3689,
-        "horas": 107.4,
-        "seg_por_vista": 98
+        "vistas": 3722,
+        "horas": 109.6,
+        "seg_por_vista": 99
       },
       {
         "nombre": "Búsqueda de YouTube",
         "vistas": 1001,
-        "horas": 40.3,
-        "seg_por_vista": 154
+        "horas": 40.8,
+        "seg_por_vista": 156
       },
       {
         "nombre": "Listas de reproducción",
-        "vistas": 184,
-        "horas": 13.3,
-        "seg_por_vista": 270
+        "vistas": 183,
+        "horas": 13.1,
+        "seg_por_vista": 266
       },
       {
         "nombre": "Suscriptores",
-        "vistas": 248,
+        "vistas": 251,
         "horas": 7.2,
-        "seg_por_vista": 77
+        "seg_por_vista": 76
       },
       {
         "nombre": "Otras páginas de YouTube",
-        "vistas": 145,
-        "horas": 7.0,
+        "vistas": 144,
+        "horas": 6.9,
         "seg_por_vista": 169
+      },
+      {
+        "nombre": "Enlaces externos",
+        "vistas": 54,
+        "horas": 1.9,
+        "seg_por_vista": 128
       },
       {
         "nombre": "Sin enlace",
@@ -1306,48 +1312,42 @@
         "seg_por_vista": 60
       },
       {
-        "nombre": "Enlaces externos",
-        "vistas": 52,
-        "horas": 1.5,
-        "seg_por_vista": 104
-      },
-      {
         "nombre": "Página del canal",
-        "vistas": 124,
+        "vistas": 125,
         "horas": 1.1,
         "seg_por_vista": 35
       },
       {
         "nombre": "Shorts",
-        "vistas": 38,
+        "vistas": 37,
         "horas": 0.1,
-        "seg_por_vista": 21
+        "seg_por_vista": 23
       }
     ],
     "por_dispositivo_365d": [
       {
         "nombre": "Móvil",
-        "vistas": 73045,
-        "horas": 905.8,
+        "vistas": 73057,
+        "horas": 906.2,
         "seg_por_vista": 49
       },
       {
         "nombre": "Televisión",
-        "vistas": 43472,
-        "horas": 243.4,
-        "seg_por_vista": 105
+        "vistas": 43511,
+        "horas": 245.7,
+        "seg_por_vista": 106
       },
       {
         "nombre": "Tableta",
-        "vistas": 2565,
-        "horas": 46.0,
+        "vistas": 2568,
+        "horas": 46.1,
         "seg_por_vista": 85
       },
       {
         "nombre": "Ordenador",
-        "vistas": 1426,
-        "horas": 30.4,
-        "seg_por_vista": 118
+        "vistas": 1430,
+        "horas": 30.7,
+        "seg_por_vista": 119
       }
     ],
     "top_videos": [
@@ -1355,17 +1355,17 @@
         "titulo": "🐻 Ositos Durmiendo 😴 | Canción Relajante para Dormir Bebés - Ruido Blanco | Mi Mundo Animalito",
         "publicado": "2026-03-16",
         "duracion_s": 1216,
-        "vistas": 17423,
-        "minutos": 22231,
-        "horas": 370.5,
+        "vistas": 17424,
+        "minutos": 22254,
+        "horas": 370.9,
         "seg_por_vista": 76
       },
       {
         "titulo": "🐱 Gatitos Durmiendo 😴 | Canción Relajante para Dormir Bebés | Mi Mundo Animalito",
         "publicado": "2026-01-09",
         "duracion_s": 246,
-        "vistas": 23351,
-        "minutos": 14075,
+        "vistas": 23352,
+        "minutos": 14076,
         "horas": 234.6,
         "seg_por_vista": 40
       },
@@ -1373,9 +1373,9 @@
         "titulo": "🐿️ Ardillas Durmiendo en el Bosque Otoñal (10 min) 😴 | Ruido Blanco y Música Relajante para Bebés",
         "publicado": "2026-02-05",
         "duracion_s": 585,
-        "vistas": 46118,
-        "minutos": 10478,
-        "horas": 174.6,
+        "vistas": 46122,
+        "minutos": 10497,
+        "horas": 174.9,
         "seg_por_vista": 54
       },
       {
@@ -1400,10 +1400,10 @@
         "titulo": "🐰 Conejitos Durmiendo 😴 | Canción Relajante para Dormir Bebés | Mi Mundo Animalito",
         "publicado": "2026-01-05",
         "duracion_s": 229,
-        "vistas": 2936,
-        "minutos": 2908,
-        "horas": 48.5,
-        "seg_por_vista": 65
+        "vistas": 2978,
+        "minutos": 3058,
+        "horas": 51.0,
+        "seg_por_vista": 67
       },
       {
         "titulo": "🐨 Koalas Familia ❤️ ESPECIAL SAN VALENTÍN 4MIN 😴 | Mi Mundo Animalito",
@@ -1504,6 +1504,10 @@
       {
         "dia": "2026-12-17",
         "vistas": 0
+      },
+      {
+        "dia": "2026-12-18",
+        "vistas": 2
       }
     ],
     "nota": "YouTube Analytics va con 1-2 días de retraso: los últimos días pueden estar incompletos."
@@ -1519,7 +1523,7 @@
     },
     {
       "nivel": "aviso",
-      "texto": "Llevas 8 días sin estreno y no hay ninguno programado."
+      "texto": "Llevas 9 días sin estreno y no hay ninguno programado."
     }
   ]
 }
