@@ -1,5 +1,5 @@
 {
-  "actualizado_utc": "2026-12-23T15:01:01Z",
+  "actualizado_utc": "2026-12-24T09:53:14Z",
   "datos_youtube": true,
   "franja_estreno": {
     "dia": "viernes",
@@ -7,7 +7,7 @@
     "zona": "America/Mexico_City"
   },
   "punto_de_partida": {
-    "actualizado": "2026-12-17",
+    "actualizado": "2026-12-24",
     "puntos": [
       {
         "titulo": "Qué hemos cambiado",
@@ -15,19 +15,19 @@
       },
       {
         "titulo": "Dónde estamos",
-        "texto": "Las horas de visualización de los últimos 12 meses y su ritmo se miden cada día en el bloque de horas de esta pestaña. Se concentraron de enero a junio, cuando había anuncios de pago; desde julio el ritmo es mucho menor. El maratón en pantalla oscura del 13 de noviembre dio la mejor semana sin anuncios y se paró a los ocho días; a finales de noviembre el ritmo volvió a ser muy bajo. La producción automática sigue parada desde el 26 de octubre."
+        "texto": "Del 24 de noviembre al 21 de diciembre el canal hizo 380 vistas y 17 horas, más de la mitad por búsqueda y casi la mitad con un solo vídeo: los conejitos de enero. El último estreno que arrancó fue el maratón de gatitos del 13 de noviembre. Las horas de los últimos 12 meses y su ritmo se miden cada día en el bloque de horas de esta pestaña. La producción automática sigue parada desde el 26 de octubre: cada vídeo se lanza a mano."
       },
       {
         "titulo": "Qué queremos",
-        "texto": "Hasta el 10 de enero el objetivo es averiguar si el canal puede hacer un vídeo que arranque con material que ya existe: 35 horas de visualización por semana de media entre el 14 de diciembre y el 10 de enero, y al menos un vídeo con 100 horas en sus dos primeras semanas. Si no se cumple ninguna de las dos, el canal pasa a mantenimiento (un maratón o una canción al mes). Las 4.000 horas en 12 meses no se alcanzan a este ritmo, y desde el 1 de febrero de 2027 YouTube pedirá 8.000 a quien solicite el Programa de Socios. La retención de los primeros segundos se sigue midiendo, pero ya no es la meta principal."
+        "texto": "Volver a estrenar, y solo con lo que funciona: vaquitas, koalas, búhos, gatitos y conejitos, en vídeos de 8 a 16 minutos. Cada estreno se lee a los 5 días: si YouTube lo ha recomendado 100 veces o más, arrancó y ese animal se repite. Hasta el 10 de enero sigue en pie el objetivo de las 8 semanas: 35 horas de visualización por semana de media, o un vídeo con 100 horas en sus dos primeras semanas."
       },
       {
         "titulo": "Lo que dicen los datos",
-        "texto": "Entre el 90 y el 94 % de las vistas llegan por vídeos sugeridos y quien llega así se va pronto; quien entra por búsqueda o por una lista de reproducción se queda de 2 a 5 veces más. YouTube nos recomienda junto a canciones cantadas, por eso probamos una nana cantada. Quienes se quedan son los de países hispanohablantes, pero desde noviembre llegan sobre todo de otros países: YouTube nos recomienda ahora junto a vídeos en inglés. Desde el 10 de noviembre los estrenos no reciben la tanda de prueba de YouTube (de 2 a 9 vistas cada uno), salvo el maratón en pantalla oscura del 13 de noviembre; todos sonaban con la misma nana, y por eso el vídeo del 11 de diciembre cambió de canción."
+        "texto": "YouTube recomienda cada vídeo casi solo en su primera semana: el 97 % de esas vistas llega en los 5 días que siguen al estreno. En la semana de un estreno que arranca el canal hace unas 138 vistas al día; el resto de los días, 16. Por eso cae cuando se deja de estrenar; no hay prueba de que YouTube nos haya castigado. Importa mucho el animal: los cinco que funcionan arrancaron en 11 de 13 vídeos normales y los demás, en ninguno de 13. Los dos vídeos de 9-10 minutos dieron el doble de horas que los de 4."
       },
       {
         "titulo": "Qué hay que tratar",
-        "texto": "1) Cerrar la prueba del maratón de ardillas en pantalla oscura: no arrancó (4 vistas), y su criterio dice que se dejan los maratones. 2) Decidir el vídeo de canción con movimiento, que no llegó al domingo 13: «Arrorró mi niño», cantada, con gatitos, se estrenó el viernes 11 y se lee el 18. 3) Medir el vídeo de 1 hora del canal Mascotas; el canal Canciones queda congelado hasta enero. 4) Cerrar las lecturas vencidas de los experimentos y decidir qué enseña esta app."
+        "texto": "1) Los estrenos del 29 de diciembre, el 5 y el 8 de enero: vaquitas (25-dic) y koalas (1-ene) ya están aprobados. 2) Dos vídeos aprobados en noviembre, patitos y gatitos, están ocultos: saber por qué. 3) Cerrar las pruebas vencidas: los maratones en pantalla oscura solo funcionaron una vez y la canción sola no arrancó. 4) El canal Canciones sigue congelado hasta enero y el de Mascotas, solo para medir."
       }
     ]
   },
@@ -35,14 +35,14 @@
     {
       "id": "horas",
       "titulo": "Horas de visualización (12 meses)",
-      "valor": "1.230,3 de 4.000 h (30,8 %)",
-      "detalle": "Últimas 4 semanas: 17,7 h. Hacen falta unas 333 h al mes.",
+      "valor": "1.230,6 de 4.000 h (30,8 %)",
+      "detalle": "Últimas 4 semanas: 17,1 h. Hacen falta unas 333 h al mes.",
       "estado": "atencion"
     },
     {
       "id": "seg_por_vista",
       "titulo": "Segundos vistos por visita (4 semanas)",
-      "valor": "162 s",
+      "valor": "159 s",
       "detalle": "Los de más de 15 min dan 89 s por visita y los de hasta 5 min 35 s.",
       "estado": "atencion"
     },
@@ -50,7 +50,7 @@
       "id": "plan_retencion",
       "titulo": "Retención a 20 s (plan de retención)",
       "valor": "79,8 % · meta 58 % · base 50,8 %",
-      "detalle": "A 10 s: 94,2 %. A 60 s: 65,5 % (meta 28 %). 2 vídeos medidos el 2026-12-22; recomendados 89 % de las vistas (+0,0 pp frente a la medición anterior).",
+      "detalle": "A 10 s: 94,2 %. A 60 s: 65,5 % (meta 28 %). 2 vídeos medidos el 2026-12-23; recomendados 89 % de las vistas (+0,0 pp frente a la medición anterior).",
       "estado": "ok"
     },
     {
@@ -71,8 +71,8 @@
       "id": "actividad",
       "titulo": "Actividad de los agentes",
       "valor": "12 tarea(s) en 7 días",
-      "detalle": "Última: Medición diaria de retención (2026-12-22): 2 vídeos medidos el 2026-12-22: retención media 94.2 % a 10 s, 79.8 % a 20 s y 65.5 % a 60 s (meta del plan: 58 % y 28 %).",
-      "estado": "ok"
+      "detalle": "1 tarea(s) fallaron. Última: Medición diaria de retención (2026-12-23): 2 vídeos medidos el 2026-12-23: retención media 94.2 % a 10 s, 79.8 % a 20 s y 65.5 % a 60 s (meta del plan: 58 % y 28 %).",
+      "estado": "atencion"
     },
     {
       "id": "competencia",
@@ -80,6 +80,13 @@
       "valor": null,
       "detalle": "9 de 12 canales de referencia subieron algún vídeo en los últimos 7 días; 5 subieron dos o más (nosotros: uno por semana). El canal con más ritmo es Soy Morita: 17 vídeos en 30 días, de unos 1.4 min.",
       "estado": "ok"
+    },
+    {
+      "id": "recomendados",
+      "titulo": "Vistas por sugeridos",
+      "valor": null,
+      "detalle": "Llegan casi solo en la primera semana de cada vídeo, y desde el 13-nov no arranca ningún estreno. No es un corte de YouTube, como se dijo el 18-dic: faltaban estrenos de los animales que funcionan. El vigía lo mide cada día.",
+      "estado": "atencion"
     },
     {
       "id": "arranque",
@@ -92,7 +99,7 @@
       "id": "fuentes",
       "titulo": "Entradas por búsqueda y listas",
       "valor": null,
-      "detalle": "Más del 90 % de las vistas vienen de sugeridos. Los títulos de búsqueda y el enlace a la lista no han subido la entrada por búsqueda y listas: 2,3 % de las vistas en los vídeos publicados desde el 26-oct, frente a una meta del 10 %.",
+      "detalle": "Del 24-nov al 21-dic, el 54 % de las vistas llegó por búsqueda y el 9 % por listas, pero porque casi no hubo recomendados: en número son unas 9 vistas al día.",
       "estado": "atencion"
     },
     {
@@ -106,7 +113,7 @@
       "id": "maratones",
       "titulo": "Maratones de 2 horas",
       "valor": null,
-      "detalle": "El de gatitos en pantalla oscura (13-nov) hizo 886 vistas en 8 días y se paró. El de búhos en luz tenue (22-nov) se quedó en 7 vistas en 3 días y esa versión se deja. El de ardillas en pantalla oscura (28-nov) se quedó en 4 vistas: no arrancó.",
+      "detalle": "De cuatro, solo arrancó el de gatitos en pantalla oscura (13-nov): 886 vistas en 8 días y se paró. Búhos en luz tenue, 7 vistas; ardillas en pantalla oscura, 4. Solo se hará otro de un vídeo que ya haya arrancado.",
       "estado": "atencion"
     },
     {
@@ -127,7 +134,7 @@
       "id": "produccion",
       "titulo": "Producción",
       "valor": null,
-      "detalle": "La producción automática sigue parada. Hasta el 10-ene solo hay pruebas con material que ya existe: el vídeo de la canción «Arrorró mi niño» se estrenó el 11-dic y se lee el 18-dic.",
+      "detalle": "Vuelven los estrenos. Vaquitas de 8 minutos, con tres nanas, está previsto para el viernes 25 de diciembre a las 18:00 de México. Después, koalas el 1 de enero, con diez clips nuevos que se mueven más. Las demás fechas las decide el propietario.",
       "estado": "en_curso"
     },
     {
@@ -146,7 +153,7 @@
     }
   ],
   "plan_retencion": {
-    "actualizado": "2026-12-12",
+    "actualizado": "2026-12-24",
     "objetivo": "Subir la retención de los vídeos recientes (con 300 vistas o más) a ≥ 58 % a los 20 s y ≥ 28 % a los 60 s antes del 30-nov, y que el 10 % de las vistas lleguen por búsqueda o listas. Desde el 29-nov-2026 es una meta secundaria: se sigue midiendo, pero el objetivo del canal es el de 8 semanas (35 h por semana de media en las semanas 5 a 8 y un vídeo con 100 h en sus dos primeras semanas; lectura el 10-ene-2027).",
     "linea_base": {
       "fecha": "2026-10-28",
@@ -325,8 +332,9 @@
       },
       {
         "id": "B1",
-        "estado": "en_curso",
+        "estado": "retirado",
         "video_id": "DuaU7vw9CXs",
+        "motivo_retiro": "18-dic: no pasa la puerta G2 del plan de reactivación. Hasta el 15-dic, último día con datos de YouTube Analytics, tuvo 2 vistas: 1 por búsqueda, 1 desde inicio o suscripciones y ninguna por recomendados. El contador público marcaba 3 el 18-dic a la 01:15 UTC. La retención a los 20 s no se puede medir con 2 vistas, y el vídeo nunca entró en data/retencion_diaria.csv, que solo mide los que tienen 50 vistas o más. Corrección del 24-dic: que todo el canal tuviera 1 vista por recomendados del 19-nov al 15-dic no era un corte de YouTube; los recomendados llegan casi solo en la primera semana de cada vídeo y no se estrenó ninguno que arrancara (docs/estudios/revision_canal_2026-12-24.md). Según la puerta, la línea B termina; si aun así se hace el vídeo de canción con movimiento lo decide el propietario.",
         "titulo": "Línea B: «Arrorró mi niño» cantada con Gatitos y título de canción (estrenado el 11-dic, 18:00 de México)",
         "nota_12_dic": "Subido privado el 11-dic con el workflow «Video cancion» y programado con «Aprobar video» para el 12-dic 00:00 UTC. El propietario lo publicó aunque no le gusta: las tomas casi no se mueven. El siguiente vídeo de canción tendrá movimiento que siga la letra.",
         "hipotesis": "Desde el 10-nov YouTube no prueba los estrenos (0 vistas por recomendados) y todos sonaban con la misma nana; los vecinos que nos recomendaban en agosto-septiembre eran canciones cantadas en español. Una canción de cuna conocida, cantada, con su nombre en el título y un audio nuevo, puede volver a recibir la tanda de prueba y llegar al público hispano.",
@@ -341,16 +349,6 @@
     "regla_de_lectura": "Un cambio solo se da por bueno si mejora la retención con una mezcla de fuentes parecida (columnas pct_recomendados y pct_busqueda): si el vídeo cambia de dónde llega el público, no se puede atribuir. Desde el 30-oct también cuenta el país: la medición diaria guarda pct_hispano, seg_hispano y seg_resto (agente_retencion.py); un vídeo que llegue sobre todo a países no hispanohablantes (como el Búhos 10 min) retiene menos con cualquier audio, así que solo se comparan vídeos con pct_hispano parecido y, si no lo es, se comparan seg_hispano entre sí."
   },
   "retencion_diaria": [
-    {
-      "fecha": "2026-11-20",
-      "videos": 3,
-      "ret_10s": 89.9,
-      "ret_20s": 70.8,
-      "ret_60s": 51.9,
-      "seg_por_visita": 134.3,
-      "pct_recomendados": 91.6,
-      "pct_busqueda_y_listas": 2.1
-    },
     {
       "fecha": "2026-11-21",
       "videos": 3,
@@ -640,6 +638,16 @@
       "seg_por_visita": 171.5,
       "pct_recomendados": 89.2,
       "pct_busqueda_y_listas": 2.1
+    },
+    {
+      "fecha": "2026-12-23",
+      "videos": 2,
+      "ret_10s": 94.2,
+      "ret_20s": 79.8,
+      "ret_60s": 65.5,
+      "seg_por_visita": 171.5,
+      "pct_recomendados": 89.2,
+      "pct_busqueda_y_listas": 2.1
     }
   ],
   "competencia": {
@@ -801,6 +809,18 @@
   },
   "actividad_agentes": [
     {
+      "fecha_utc": "2026-12-23T15:40:55Z",
+      "agente": "Medición diaria de retención",
+      "resultado": "ok",
+      "resumen": "2 vídeos medidos el 2026-12-23: retención media 94.2 % a 10 s, 79.8 % a 20 s y 65.5 % a 60 s (meta del plan: 58 % y 28 %)."
+    },
+    {
+      "fecha_utc": "2026-12-23T15:40:51Z",
+      "agente": "Propuesta de mejoras",
+      "resultado": "fallo",
+      "resumen": "No terminó (requests.exceptions.ReadTimeout: HTTPSConnectionPool(host='api.anthropic.com', port=443): Read timed out. (read timeout=120))"
+    },
+    {
       "fecha_utc": "2026-12-22T15:42:27Z",
       "agente": "Medición diaria de retención",
       "resultado": "ok",
@@ -877,18 +897,6 @@
       "agente": "Medición diaria de retención",
       "resultado": "ok",
       "resumen": "2 vídeos medidos el 2026-12-16: retención media 94.2 % a 10 s, 79.8 % a 20 s y 65.6 % a 60 s (meta del plan: 58 % y 28 %)."
-    },
-    {
-      "fecha_utc": "2026-12-16T03:37:14Z",
-      "agente": "Propuesta de mejoras",
-      "resultado": "ok",
-      "resumen": "Propuesta nueva: propuesta_mejoras_2026-12-16.md."
-    },
-    {
-      "fecha_utc": "2026-12-15T04:47:45Z",
-      "agente": "Medición diaria de retención",
-      "resultado": "ok",
-      "resumen": "2 vídeos medidos el 2026-12-15: retención media 94.2 % a 10 s, 79.8 % a 20 s y 65.6 % a 60 s (meta del plan: 58 % y 28 %)."
     }
   ],
   "agentes": [
@@ -984,7 +992,7 @@
       "ultima_actividad": "2026-12-17T23:19:37Z",
       "ultimo_run": {
         "estado": "success",
-        "fecha": "2026-12-22T20:41:15Z",
+        "fecha": "2026-12-23T20:28:04Z",
         "evento": "schedule"
       }
     },
@@ -1013,8 +1021,8 @@
       "id": "mejoras",
       "nombre": "Agente de mejoras",
       "tipo": "automatico",
-      "cadencia": "Domingos 09:00 UTC",
-      "rol": "Lee el informe, las métricas y los últimos vídeos, y propone las 3 mejoras más útiles con evidencia. Solo propone: no toca el código ni el canal.",
+      "cadencia": "Miércoles 08:00 UTC y domingos 09:00 UTC",
+      "rol": "Lee el informe, las métricas, qué animales arrancan y la competencia, y dice qué vídeo estrenar ahora y de 1 a 3 ideas nuevas con evidencia. Solo propone: no toca el código ni el canal.",
       "scripts": [
         "monitoring/agente_mejoras.py"
       ],
@@ -1045,8 +1053,8 @@
       "ultima_actividad": null,
       "ultimo_run": {
         "estado": "in_progress",
-        "fecha": "2026-12-23T15:00:22Z",
-        "evento": "schedule"
+        "fecha": "2026-12-24T09:52:33Z",
+        "evento": "push"
       }
     },
     {
@@ -1100,6 +1108,26 @@
       "ultimo_run": null
     },
     {
+      "id": "vigia",
+      "nombre": "Vigía del canal",
+      "tipo": "automatico",
+      "cadencia": "Todos los días 08:00 UTC",
+      "rol": "Avisa si llevamos más de 5 días sin estrenar y no hay nada programado, si un vídeo aprobado sigue oculto y si un estreno arrancó o no a los 5 días. También cuenta qué animales arrancan.",
+      "scripts": [
+        "agente_vigia.py"
+      ],
+      "salidas": "data/vigia.json y un Issue cuando hay un aviso nuevo",
+      "gasta_creditos": false,
+      "estado": "ok",
+      "detalle": "Último run correcto.",
+      "ultima_actividad": "2026-12-23T15:40:55Z",
+      "ultimo_run": {
+        "estado": "success",
+        "fecha": "2026-12-23T15:41:02Z",
+        "evento": "schedule"
+      }
+    },
+    {
       "id": "pulso",
       "nombre": "Pulso de la competencia",
       "tipo": "automatico",
@@ -1113,10 +1141,10 @@
       "gasta_creditos": false,
       "estado": "ok",
       "detalle": "Último run correcto.",
-      "ultima_actividad": "2026-12-22T15:42:27Z",
+      "ultima_actividad": "2026-12-23T15:40:55Z",
       "ultimo_run": {
         "estado": "success",
-        "fecha": "2026-12-22T15:42:34Z",
+        "fecha": "2026-12-23T15:41:02Z",
         "evento": "schedule"
       }
     },
@@ -1124,8 +1152,8 @@
       "id": "rotacion",
       "nombre": "Rotación de agentes",
       "tipo": "automatico",
-      "cadencia": "Cada día laborable 08:00 UTC",
-      "rol": "Reparte el trabajo por días para que los agentes no estén parados entre estrenos: pulso de la competencia (lun y jue), lectura de horas y retención (mar y vie), propuesta de mejoras con IA (mié). Anota cada tarea en el registro de actividad.",
+      "cadencia": "Todos los días 08:00 UTC",
+      "rol": "Reparte el trabajo para que los agentes no estén parados entre estrenos: vigía y retención cada día, pulso de la competencia (lun y jue), lectura de horas (mar y vie) y propuesta de mejoras con IA (mié). GitHub lo arranca con horas de retraso: hace las tareas del día que tocaba. Anota cada tarea en el registro de actividad.",
       "scripts": [
         "agente_actividad.py",
         "lib/actividad.py"
@@ -1134,10 +1162,10 @@
       "gasta_creditos": false,
       "estado": "ok",
       "detalle": "Último run correcto.",
-      "ultima_actividad": "2026-12-22T15:42:27Z",
+      "ultima_actividad": "2026-12-23T15:40:55Z",
       "ultimo_run": {
         "estado": "success",
-        "fecha": "2026-12-22T15:42:34Z",
+        "fecha": "2026-12-23T15:41:02Z",
         "evento": "schedule"
       }
     },
@@ -1155,10 +1183,10 @@
       "gasta_creditos": false,
       "estado": "ok",
       "detalle": "Último run correcto.",
-      "ultima_actividad": "2026-12-22",
+      "ultima_actividad": "2026-12-23",
       "ultimo_run": {
         "estado": "success",
-        "fecha": "2026-12-22T15:42:34Z",
+        "fecha": "2026-12-23T15:41:02Z",
         "evento": "schedule"
       }
     }
@@ -1167,19 +1195,19 @@
     "pausado": 1,
     "en_espera": 3,
     "bajo_demanda": 3,
-    "ok": 7
+    "ok": 8
   },
   "horas": {
     "objetivo_h": 4000,
-    "horas_365d": 1230.3,
+    "horas_365d": 1230.6,
     "pct_objetivo": 30.8,
-    "faltan_h": 2769.7,
-    "horas_28d": 17.7,
-    "horas_7d": 5.0,
-    "ritmo_anual_h": 231,
-    "veces_hasta_objetivo": 17.4,
+    "faltan_h": 2769.4,
+    "horas_28d": 17.1,
+    "horas_7d": 4.9,
+    "ritmo_anual_h": 223,
+    "veces_hasta_objetivo": 17.9,
     "horas_mes_necesarias": 333,
-    "seg_por_vista_28d": 162,
+    "seg_por_vista_28d": 159,
     "meses": [
       {
         "mes": "2026-01",
@@ -1238,26 +1266,26 @@
       },
       {
         "mes": "2026-12",
-        "vistas": 269,
-        "horas": 12.5
+        "vistas": 280,
+        "horas": 12.8
       }
     ],
     "por_formato": [
       {
         "formato": "hasta 5 min",
         "videos": 34,
-        "vistas": 51813,
-        "horas": 497.2,
+        "vistas": 51822,
+        "horas": 497.4,
         "seg_por_vista": 35,
         "horas_por_video": 14.6
       },
       {
         "formato": "de 6 a 15 min",
         "videos": 7,
-        "vistas": 48800,
-        "horas": 256.4,
+        "vistas": 48801,
+        "horas": 256.6,
         "seg_por_vista": 19,
-        "horas_por_video": 36.6
+        "horas_por_video": 36.7
       },
       {
         "formato": "más de 15 min",
@@ -1277,19 +1305,19 @@
       },
       {
         "nombre": "Búsqueda de YouTube",
-        "vistas": 994,
-        "horas": 40.3,
-        "seg_por_vista": 156
+        "vistas": 987,
+        "horas": 39.9,
+        "seg_por_vista": 155
       },
       {
         "nombre": "Listas de reproducción",
-        "vistas": 185,
-        "horas": 12.8,
-        "seg_por_vista": 260
+        "vistas": 183,
+        "horas": 12.6,
+        "seg_por_vista": 258
       },
       {
         "nombre": "Suscriptores",
-        "vistas": 249,
+        "vistas": 250,
         "horas": 7.2,
         "seg_por_vista": 77
       },
@@ -1307,13 +1335,13 @@
       },
       {
         "nombre": "Sin enlace",
-        "vistas": 93,
+        "vistas": 94,
         "horas": 1.6,
         "seg_por_vista": 60
       },
       {
         "nombre": "Página del canal",
-        "vistas": 122,
+        "vistas": 123,
         "horas": 1.1,
         "seg_por_vista": 35
       },
@@ -1327,21 +1355,21 @@
     "por_dispositivo_365d": [
       {
         "nombre": "Móvil",
-        "vistas": 73069,
+        "vistas": 73076,
         "horas": 906.8,
         "seg_por_vista": 49
       },
       {
         "nombre": "Televisión",
-        "vistas": 43513,
-        "horas": 245.8,
+        "vistas": 43516,
+        "horas": 245.9,
         "seg_por_vista": 106
       },
       {
         "nombre": "Tableta",
-        "vistas": 2570,
-        "horas": 46.3,
-        "seg_por_vista": 85
+        "vistas": 2571,
+        "horas": 46.5,
+        "seg_por_vista": 86
       },
       {
         "nombre": "Ordenador",
@@ -1373,9 +1401,9 @@
         "titulo": "🐿️ Ardillas Durmiendo en el Bosque Otoñal (10 min) 😴 | Ruido Blanco y Música Relajante para Bebés",
         "publicado": "2026-02-05",
         "duracion_s": 585,
-        "vistas": 46125,
-        "minutos": 10517,
-        "horas": 175.3,
+        "vistas": 46126,
+        "minutos": 10527,
+        "horas": 175.4,
         "seg_por_vista": 54
       },
       {
@@ -1400,9 +1428,9 @@
         "titulo": "🐰 Conejitos Durmiendo 😴 | Canción Relajante para Dormir Bebés | Mi Mundo Animalito",
         "publicado": "2026-01-05",
         "duracion_s": 229,
-        "vistas": 2980,
-        "minutos": 3060,
-        "horas": 51.0,
+        "vistas": 2984,
+        "minutos": 3064,
+        "horas": 51.1,
         "seg_por_vista": 67
       },
       {
@@ -1465,6 +1493,13 @@
       "estreno_utc": "2026-11-16T00:00:16Z"
     },
     {
+      "animal": "Koalas",
+      "estado": "en_cola",
+      "duracion_min": 4,
+      "semana": "Sem53",
+      "estreno_utc": null
+    },
+    {
       "animal": "Gatitos",
       "estado": "publicado",
       "duracion_min": 3,
@@ -1516,6 +1551,10 @@
       {
         "dia": "2026-12-20",
         "vistas": 0
+      },
+      {
+        "dia": "2026-12-21",
+        "vistas": 0
       }
     ],
     "nota": "YouTube Analytics va con 1-2 días de retraso: los últimos días pueden estar incompletos."
@@ -1531,7 +1570,7 @@
     },
     {
       "nivel": "aviso",
-      "texto": "Llevas 11 días sin estreno y no hay ninguno programado."
+      "texto": "Llevas 12 días sin estreno y no hay ninguno programado."
     }
   ]
 }
