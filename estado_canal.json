@@ -1,5 +1,5 @@
 {
-  "actualizado_utc": "2026-12-24T09:53:14Z",
+  "actualizado_utc": "2026-12-24T14:58:58Z",
   "datos_youtube": true,
   "franja_estreno": {
     "dia": "viernes",
@@ -55,9 +55,9 @@
     },
     {
       "id": "estrenos",
-      "titulo": "Próximo estreno",
-      "valor": "Ninguno programado",
-      "detalle": "2 vídeo(s) esperando aprobación.",
+      "titulo": "Próximo estreno y colchón",
+      "valor": "Vaquitas mañana (26/12)",
+      "detalle": "1 estreno(s) programado(s) hasta el 26/12 (1 días de colchón) y 2 en reserva sin fecha.",
       "estado": "alerta"
     },
     {
@@ -70,8 +70,8 @@
     {
       "id": "actividad",
       "titulo": "Actividad de los agentes",
-      "valor": "12 tarea(s) en 7 días",
-      "detalle": "1 tarea(s) fallaron. Última: Medición diaria de retención (2026-12-23): 2 vídeos medidos el 2026-12-23: retención media 94.2 % a 10 s, 79.8 % a 20 s y 65.5 % a 60 s (meta del plan: 58 % y 28 %).",
+      "valor": "11 tarea(s) en 7 días",
+      "detalle": "1 tarea(s) fallaron. Última: Vigía del canal (2026-12-24): AVISO: Hace 12 días del último estreno (Gatitos, 12-dic) y no hay nada programado. El vídeo de Patitos del 14-nov está aprobado pero sigue oculto (Kp8gY5Q6AK8). Y 2 más en data/vigia.json.",
       "estado": "atencion"
     },
     {
@@ -809,6 +809,12 @@
   },
   "actividad_agentes": [
     {
+      "fecha_utc": "2026-12-24T09:54:50Z",
+      "agente": "Vigía del canal",
+      "resultado": "ok",
+      "resumen": "AVISO: Hace 12 días del último estreno (Gatitos, 12-dic) y no hay nada programado. El vídeo de Patitos del 14-nov está aprobado pero sigue oculto (Kp8gY5Q6AK8). Y 2 más en data/vigia.json."
+    },
+    {
       "fecha_utc": "2026-12-23T15:40:55Z",
       "agente": "Medición diaria de retención",
       "resultado": "ok",
@@ -891,12 +897,6 @@
       "agente": "Propuesta de mejoras",
       "resultado": "ok",
       "resumen": "Propuesta nueva: propuesta_mejoras_2026-12-16.md."
-    },
-    {
-      "fecha_utc": "2026-12-16T03:37:18Z",
-      "agente": "Medición diaria de retención",
-      "resultado": "ok",
-      "resumen": "2 vídeos medidos el 2026-12-16: retención media 94.2 % a 10 s, 79.8 % a 20 s y 65.6 % a 60 s (meta del plan: 58 % y 28 %)."
     }
   ],
   "agentes": [
@@ -918,7 +918,7 @@
       "ultima_actividad": "2026-11-09T10:38:44Z",
       "ultimo_run": {
         "estado": "failure",
-        "fecha": "2026-10-25T22:18:07Z",
+        "fecha": "2026-12-24T10:35:50Z",
         "evento": "workflow_dispatch"
       }
     },
@@ -935,7 +935,7 @@
       "gasta_creditos": false,
       "estado": "en_espera",
       "detalle": "Se activa con la próxima producción.",
-      "ultima_actividad": "2026-10-28T23:40:12",
+      "ultima_actividad": "2026-12-24T10:35:44",
       "ultimo_run": null
     },
     {
@@ -971,7 +971,7 @@
       "ultima_actividad": null,
       "ultimo_run": {
         "estado": "success",
-        "fecha": "2026-12-11T00:44:59Z",
+        "fecha": "2026-12-24T10:31:16Z",
         "evento": "workflow_dispatch"
       }
     },
@@ -1053,8 +1053,8 @@
       "ultima_actividad": null,
       "ultimo_run": {
         "estado": "in_progress",
-        "fecha": "2026-12-24T09:52:33Z",
-        "evento": "push"
+        "fecha": "2026-12-24T14:58:18Z",
+        "evento": "schedule"
       }
     },
     {
@@ -1120,11 +1120,11 @@
       "gasta_creditos": false,
       "estado": "ok",
       "detalle": "Último run correcto.",
-      "ultima_actividad": "2026-12-23T15:40:55Z",
+      "ultima_actividad": "2026-12-24T09:54:50Z",
       "ultimo_run": {
         "estado": "success",
-        "fecha": "2026-12-23T15:41:02Z",
-        "evento": "schedule"
+        "fecha": "2026-12-24T09:54:55Z",
+        "evento": "workflow_dispatch"
       }
     },
     {
@@ -1141,11 +1141,11 @@
       "gasta_creditos": false,
       "estado": "ok",
       "detalle": "Último run correcto.",
-      "ultima_actividad": "2026-12-23T15:40:55Z",
+      "ultima_actividad": "2026-12-24T09:54:50Z",
       "ultimo_run": {
         "estado": "success",
-        "fecha": "2026-12-23T15:41:02Z",
-        "evento": "schedule"
+        "fecha": "2026-12-24T09:54:55Z",
+        "evento": "workflow_dispatch"
       }
     },
     {
@@ -1162,11 +1162,11 @@
       "gasta_creditos": false,
       "estado": "ok",
       "detalle": "Último run correcto.",
-      "ultima_actividad": "2026-12-23T15:40:55Z",
+      "ultima_actividad": "2026-12-24T09:54:50Z",
       "ultimo_run": {
         "estado": "success",
-        "fecha": "2026-12-23T15:41:02Z",
-        "evento": "schedule"
+        "fecha": "2026-12-24T09:54:55Z",
+        "evento": "workflow_dispatch"
       }
     },
     {
@@ -1186,8 +1186,8 @@
       "ultima_actividad": "2026-12-23",
       "ultimo_run": {
         "estado": "success",
-        "fecha": "2026-12-23T15:41:02Z",
-        "evento": "schedule"
+        "fecha": "2026-12-24T09:54:55Z",
+        "evento": "workflow_dispatch"
       }
     }
   ],
@@ -1472,12 +1472,25 @@
     ],
     "nota": "Horas reales de YouTube Analytics. Ojo: el total de 12 meses es una ventana móvil, así que los meses buenos del principio del año irán saliendo de la cuenta."
   },
-  "proximo_estreno": null,
+  "proximo_estreno": {
+    "animal": "Vaquitas",
+    "estado": "programado",
+    "duracion_min": 8,
+    "semana": "Sem52",
+    "estreno_utc": "2026-12-26T00:00:00Z"
+  },
   "animal_que_toca": {
-    "animal": "Ardillas",
-    "ultimo_estreno": "2026-10-08"
+    "animal": "Ovejitas",
+    "ultimo_estreno": "2026-11-12"
   },
   "calendario": [
+    {
+      "animal": "Vaquitas",
+      "estado": "programado",
+      "duracion_min": 8,
+      "semana": "Sem52",
+      "estreno_utc": "2026-12-26T00:00:00Z"
+    },
     {
       "animal": "Patitos",
       "estado": "esperando_aprobacion",
@@ -1491,6 +1504,20 @@
       "duracion_min": 4,
       "semana": "Sem46",
       "estreno_utc": "2026-11-16T00:00:16Z"
+    },
+    {
+      "animal": "Ardillas",
+      "estado": "en_cola",
+      "duracion_min": 4,
+      "semana": "Sem52",
+      "estreno_utc": null
+    },
+    {
+      "animal": "Buhos",
+      "estado": "en_cola",
+      "duracion_min": 4,
+      "semana": "Sem52",
+      "estreno_utc": null
     },
     {
       "animal": "Koalas",
@@ -1563,14 +1590,6 @@
     {
       "nivel": "info",
       "texto": "2 vídeo(s) privado(s) esperando tu aprobación: Gatitos, Patitos."
-    },
-    {
-      "nivel": "aviso",
-      "texto": "No hay ningún estreno programado."
-    },
-    {
-      "nivel": "aviso",
-      "texto": "Llevas 12 días sin estreno y no hay ninguno programado."
     }
   ]
 }
